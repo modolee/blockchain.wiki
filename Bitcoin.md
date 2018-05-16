@@ -32,3 +32,8 @@
 ## 사이트
 * [learn me a bitcoin](http://learnmeabitcoin.com)
   * 비트코인의 주요 개념들을 그림과 실습 도구를 통해서 쉽게 설명하고 있다.
+
+## 궁금증
+* 블록은 왜 10분 마다 생성되는가?
+  * [Why do I have to wait 10 minutes before I can spend money I received @ 비트코인 위키](https://en.bitcoin.it/wiki/Help:FAQ#Why_do_I_have_to_wait_10_minutes_before_I_can_spend_money_I_received.3F)
+  * [The Mystery Behind Block Time - Prabath Siriwardena @ 미디엄](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a)
