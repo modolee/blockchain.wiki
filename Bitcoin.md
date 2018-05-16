@@ -1,4 +1,4 @@
-# 비트코인 학습 관련 자료
+# 비트코인 학습 자료
 
 ## 백서
 * [원문](https://bitcoin.org/bitcoin.pdf)
@@ -14,3 +14,15 @@
 * [신세계 질서를 불러오는 세계 경제 붕괴와 돈의 비밀](https://youtu.be/1_0li7LByTM) - 1:25:33
   * 화페와 돈의 차이를 시작으로 인플레이션 발생 원인, 달러가 찍어져 나오는 과정 등 화폐 체계의 문제점을 지적하는 내용
 * [문송합니다 - 스튜디오 디센트럴](https://www.youtube.com/playlist?list=PLmeme46u9r2BUi-KFJ__YtDcl2Eh0hEp4)
+
+## 글
+* 
+
+## 실습 도구
+* [SHA256 해시 변환기](http://learnmeabitcoin.com/tools/sha256/)
+  * 실제 SHA256 변환 값을 확인해 볼 수 있는 도구
+* [채굴 시뮬레이터](http://yogh.io/?#mine:last)
+  * 실제 블록 헤더를 펼쳐 놓고, Nonce, ExtraNonce, Timestamp를 변화시키며 채굴 과정을 이해할 수 있는 도구
+
+## 사이트
+* [learn me a bitcoin](http://learnmeabitcoin.com)
