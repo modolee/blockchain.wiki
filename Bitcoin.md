@@ -1,8 +1,8 @@
 # 비트코인 학습 자료
 
 ## 백서
-* [원문](https://bitcoin.org/bitcoin.pdf)
-* [번역본](https://encodent.com/bitcoin)
+* [영어 원본](https://bitcoin.org/bitcoin.pdf)
+* [한글 번역본](https://encodent.com/bitcoin)
 
 ## 도서
 * [비트코인 현상, 블록체인 2.0](http://www.yes24.com/24/goods/43213954?Pcode=013)
