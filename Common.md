@@ -8,9 +8,9 @@
 
 ## 글
   * 표철민 체인파트너스 대표
-    * 블록체인 암호화폐 초보자떼기 - 추후 파일 업로드 예정
-    * 블록체인 혁명과 콘텐츠 비즈니스의 기회 - 추후 파일 업로드 예정
-    * 블록체인 비즈니스의 거의 모든 것 - 추후 파일 업로드 예정
+    * [블록체인 암호화폐 초보자떼기](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90-%EC%B4%88%EB%B3%B4%EC%9E%90%EB%96%BC%EA%B8%B0.pdf)
+    * [블록체인 혁명과 콘텐츠 비즈니스의 기회](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_for_content_industy.pdf)
+    * [블록체인 비즈니스의 거의 모든 것](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_Business_101_Chain_Partners.pdf)
     * [블록체인은 현재 어디쯤 와있나?](https://charlespyo.com/2017/11/16/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%9D%80-%ED%98%84%EC%9E%AC-%EC%96%B4%EB%94%94%EC%AF%A4-%EC%99%80%EC%9E%88%EB%82%98/)
 
 ## 팟캐스트
