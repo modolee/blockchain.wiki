@@ -15,11 +15,11 @@
 ## 영상
 * [신세계 질서를 불러오는 세계 경제 붕괴와 돈의 비밀](https://youtu.be/1_0li7LByTM) - 1:25:33
   * 화페와 돈의 차이를 시작으로 인플레이션 발생 원인, 달러가 찍어져 나오는 과정 등 화폐 체계의 문제점을 지적하는 내용
-* [문송합니다 - 스튜디오 디센트럴](https://www.youtube.com/playlist?list=PLmeme46u9r2BUi-KFJ__YtDcl2Eh0hEp4)
-  * **Mastering Bitcoin**의 내용을 문과생들도 이해할 수 있게 쉽게 전달하겠다는 취지의 방송. 이론 뿐만 아니라 실습을 같이 병행하여 이해를 더 쉽게 한다.
+* [문송합니다](https://www.youtube.com/playlist?list=PLmeme46u9r2BUi-KFJ__YtDcl2Eh0hEp4)
+  * **Mastering Bitcoin**의 내용을 문과생들도 이해할 수 있게 쉽게 전달하겠다는 취지의 방송. 이론 뿐만 아니라 실습을 같이 병행하여 이해를 더 쉽게 한다. - 스튜디오 디센트럴
 
 ## 글
-* 
+* [블록체인 한 번에 이해하기](http://homoefficio.github.io/2017/11/19/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%95%9C-%EB%B2%88%EC%97%90-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0/)
 
 ## 실습 도구
 * [Blockchain.info](https://blockchain.info/)
