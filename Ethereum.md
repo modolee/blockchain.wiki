@@ -26,18 +26,25 @@
 * [이더리움 공식 위키](https://github.com/ethereum/wiki/wiki)
 * [이더리움 개념 정리](https://github.com/modolee/blockchain/blob/master/ethereum/summary.md) - modolee
 
-
 ## 실습 도구
 * [Etherscan.io](https://etherscan.io/)
   * 현재 생성되고 있는 블록의 정보를 확인할 수 있는 도구
 * [EthGasStation.info](https://ethgasstation.info/)
   * 이더리움 네트워크 평균 Gas fee를 확인할 수 있는 도구
 
-## 솔리디티 학습
-  * [크립토 좀비](https://cryptozombies.io)
-  * 
-
 ## 사이트
 * [wisefree](http://wisefree.tistory.com/category/%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D) - 박재현님 블로그
+
+## Smart Contract & Dapp
+* [크립토 키티](https://www.cryptokitties.co/)
+  * 이더리움 네트워크에 엄청난 부하를 만들었던 최초의 성공(?)적인 게임
+* [opensea](https://opensea.io/assets)
+  * 크립토 키티와 같이 ERC721로 만들어진 게임 자산을 거래하는 마켓 플레이스
+* [크립토 좀비](https://cryptozombies.io)
+  * 크립토 키티의 아류작이 아닌 좀비 게임을 만드는 과정을 통해서 Solidity를 학습할 수 있는 서비스
+* 취약점 분석
+  * [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(상)](https://youtu.be/KMaURu9FC-U) - 코인사이트
+  * [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(하)](https://youtu.be/A5mYsFsypms) - 코인사이트
+  * [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9) - Jason Kim
 
 ## 궁금증
