@@ -3,6 +3,7 @@
 ## 개발 환경
 ### 블록체인 노드
 * [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
+* [Parity](https://www.parity.io/)
 * [Ganache](http://truffleframework.com/ganache/) - Private Network
 ### Dapp 브라우저 & 지갑
 * [Mist](https://github.com/ethereum/mist)
@@ -12,7 +13,6 @@
   * Ethereum Wallet은 오직 the ethereum wallet Dapp만 돌릴 수 있다.
   * Mist = wallet + Dapp browser
   * Ethereum Wallet = wallet
-* [Parity](https://www.parity.io/)
 * [MetaMask](https://metamask.io/)
 ### 프레임워크 & 라이브러리
 * [Truffle](http://truffleframework.com/)
