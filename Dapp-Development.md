@@ -20,8 +20,11 @@
 ### 프레임워크 & 라이브러리
 * [Truffle](http://truffleframework.com/)
 * [OpenZeppelin](https://openzeppelin.org/)
-### IDE
+### Online IDE
 * [Remix](https://remix.ethereum.org)
+  * 코드 작성 및 배포 가능
+* [EthFiddle](https://ethfiddle.com/)
+  * 코드 작성만 가능
 
 ## 개발 튜토리얼
 * https://hackernoon.com/@dev_zl
