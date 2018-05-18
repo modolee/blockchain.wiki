@@ -5,7 +5,7 @@
 * [Ganache](http://truffleframework.com/ganache/)
 * [Geth](https://geth.ethereum.org/downloads/)
 ### 지갑
-* [Mist]()
+* [Mist](https://github.com/ethereum/mist) - the Ethereum wallet
 * [Parity](https://www.parity.io/)
 * [MetaMask](https://metamask.io/)
 ### 프레임워크 & 라이브러리
