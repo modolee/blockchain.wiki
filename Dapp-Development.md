@@ -4,8 +4,10 @@
 ### 블록체인 노드
 * [Ganache](http://truffleframework.com/ganache/)
 * [Geth](https://geth.ethereum.org/downloads/)
-### 지갑
-* [Mist](https://github.com/ethereum/mist) - the Ethereum wallet
+### Dapp 브라우저 & 지갑
+* [Mist](https://github.com/ethereum/mist)
+* [Ethereum Wallet](https://wallet.ethereum.org/)
+  * [Mist랑 Ethereum Wallet이랑 무슨 차이인가?](https://ethereum.stackexchange.com/questions/21523/ethereum-wallet-vs-mist-vs-testnet-vs-mainnet?rq=1) -> Mist, Ethereum Wallet 모두 Dapp browser이다. 그런데 Ethereum Wallet은 오직 the ethereum wallet Dapp만 돌릴 수 있다.
 * [Parity](https://www.parity.io/)
 * [MetaMask](https://metamask.io/)
 ### 프레임워크 & 라이브러리
