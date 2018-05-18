@@ -2,8 +2,8 @@
 
 ## 개발 환경
 ### 블록체인 노드
-* [Ganache](http://truffleframework.com/ganache/)
-* [Geth](https://geth.ethereum.org/downloads/)
+* [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
+* [Ganache](http://truffleframework.com/ganache/) - Private Network
 ### Dapp 브라우저 & 지갑
 * [Mist](https://github.com/ethereum/mist)
 * [Ethereum Wallet](https://wallet.ethereum.org/)
