@@ -27,6 +27,6 @@
   * 코드 작성만 가능
 
 ## 개발 튜토리얼
-* https://hackernoon.com/@dev_zl
-* https://medium.com/@yoonjae
-* https://steemit.com/@dangen
+* [Ethereum Development Walkthrough](https://hackernoon.com/@dev_zl) - dev_zl
+* [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
+* [Truffle, Node.js, React.js를 이용한 dApp 개발](https://steemit.com/@dangen) - 손당근
