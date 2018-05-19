@@ -3,4 +3,3 @@
 * [Bitcoin](https://github.com/modolee/blockchain/wiki/Bitcoin)
 * [Ethereum](https://github.com/modolee/blockchain/wiki/Ethereum)
   * [Dapp Development](https://github.com/modolee/blockchain/wiki/Dapp-Development)
-  * [ERC](https://github.com/modolee/blockchain/wiki/ERC)
