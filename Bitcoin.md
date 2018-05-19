@@ -30,6 +30,9 @@
 ## 사이트
 * [learn me a bitcoin](http://learnmeabitcoin.com)
   * 비트코인의 주요 개념들을 그림과 실습 도구를 통해서 쉽게 설명하고 있다.
+* [anders blockchain demo](https://anders.com/blockchain/)
+  * Hash, Block, Blockchain, Distributed, Tokens, Coinbase의 개념을 한 방에 이해할 수 있게 정리 된 곳
+  * [문송합니다 시즌1 에피소드2 실습 : 나의 첫 블록체인](https://youtu.be/GOpWWml3Dwk)에서 쉽게 설명해 준다.
 
 ## 궁금증
 * 블록은 왜 10분 마다 생성되는가?
