@@ -29,3 +29,4 @@
 ## 개발 튜토리얼
 * https://hackernoon.com/@dev_zl
 * https://medium.com/@yoonjae
+* https://steemit.com/@dangen
