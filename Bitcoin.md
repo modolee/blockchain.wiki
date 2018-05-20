@@ -13,8 +13,8 @@
   * "비트코인, 블록체인과 금융의 혁신"의 원서로 조금 더 내용이 추가되었다.
 
 ## 영상
-* [문송합니다](https://www.youtube.com/playlist?list=PLmeme46u9r2BUi-KFJ__YtDcl2Eh0hEp4)
-  * **Mastering Bitcoin**의 내용을 문과생들도 이해할 수 있게 쉽게 전달하겠다는 취지의 방송. 이론 뿐만 아니라 실습을 같이 병행하여 이해를 더 쉽게 한다. - 스튜디오 디센트럴
+* [문송합니다](https://www.youtube.com/playlist?list=PLmeme46u9r2BUi-KFJ__YtDcl2Eh0hEp4) - 스튜디오 디센트럴
+  * **Mastering Bitcoin**의 내용을 문과생들도 이해할 수 있게 쉽게 전달하겠다는 취지의 방송. 이론 뿐만 아니라 실습을 같이 병행하여 이해를 더 쉽게 한다. 
 
 ## 글
 * [블록체인 한 번에 이해하기](http://homoefficio.github.io/2017/11/19/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%95%9C-%EB%B2%88%EC%97%90-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0/)
@@ -36,6 +36,6 @@
 
 ## 궁금증
 * 블록은 왜 10분 마다 생성되는가?
-  * [Why do I have to wait 10 minutes before I can spend money I received @ 비트코인 위키](https://en.bitcoin.it/wiki/Help:FAQ#Why_do_I_have_to_wait_10_minutes_before_I_can_spend_money_I_received.3F)
-  * [The Mystery Behind Block Time - Prabath Siriwardena @ 미디엄](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a)
+  * [Why do I have to wait 10 minutes before I can spend money I received](https://en.bitcoin.it/wiki/Help:FAQ#Why_do_I_have_to_wait_10_minutes_before_I_can_spend_money_I_received.3F) @ 비트코인 위키
+  * [The Mystery Behind Block Time - Prabath Siriwardena](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a) @ 미디엄
   * [왜 10분이나 걸리나요?](https://www.ddengle.com/board_FAQ/2844210)
