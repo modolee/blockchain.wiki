@@ -31,7 +31,9 @@
     * https://bitcoin.stackexchange.com/questions/63375/what-is-the-difference-between-on-chain-scaling-and-off-chain-scaling
 - [ ] 오프 체인 트랜잭션 처리 방법
   - [ ] Payment Channels
+    * 예 : 라이트닝 네트워크, 라이덴 네트워크
   - [ ] Sidechains
+    * 예 : 플라즈마
   - [ ] Credit-Based Solutions
     - [ ] Trusted Third Parties
     - [ ] Auditing
