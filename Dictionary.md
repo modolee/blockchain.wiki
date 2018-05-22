@@ -10,6 +10,7 @@
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=963&page=3&cate=IN100)
   - [ ] [플라즈마 (Plasma)](http://plasma.io/)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=926&page=3&cate=IN100)
+    * https://steemit.com/coinkorea/@wansoon16/3-side-chain-solution-ethereum-plasma-mvp
   - [ ] 샤딩 (Sharding)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=1494&page=1&cate=IN100)
 
