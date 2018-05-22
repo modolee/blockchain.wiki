@@ -42,6 +42,12 @@
     * 참고 자료
       * http://www.seunghwanhan.com/2016/07/sidechain.html
       * https://blockstream.com/technology/#sidechains
+    - [ ] 차일드 체인 (Child-chain)
+      * https://www.jelurida.com/child-chains-and-side-chains
+    - [ ] 댑 체인 (DAppChain)
+      * https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa
+    - [ ] 체인 상호 운영성(Chain Interoperability)
+      * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
   - [ ] Credit-Based Solutions
     - [ ] Trusted Third Parties
     - [ ] Auditing
@@ -53,9 +59,6 @@
   - [ ] 아토믹 스왑 (Atomic Swap)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=683&page=4&cate=IN100)
   - [ ] 다중 서명 (Multi-signature)
-  - [ ] 차일드 체인 (Child-chain)
-  - [ ] 체인 상호 운영성(Chain Interoperability)
-    * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
 
 - [ ] 포크 (Fork)
   - [ ] 우연한 포크 (Accidental fork)
