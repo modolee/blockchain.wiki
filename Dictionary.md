@@ -32,6 +32,8 @@
 - [ ] 오프 체인 트랜잭션 처리 방법
   - [ ] Payment Channels
     * 예 : 라이트닝 네트워크, 라이덴 네트워크
+    * 참고 자료
+      * https://medium.com/@jjgjoojis/%EC%98%A4%ED%94%84%EC%B2%B4%EC%9D%B8-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A7%80%EB%B6%88-%EC%B1%84%EB%84%90-11ac8cdfac8a
   - [ ] Sidechains
     * 예 : 플라즈마
   - [ ] Credit-Based Solutions
