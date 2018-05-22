@@ -10,7 +10,9 @@
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=963&page=3&cate=IN100)
   - [ ] [플라즈마 (Plasma)](http://plasma.io/)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=926&page=3&cate=IN100)
-    * https://steemit.com/coinkorea/@wansoon16/3-side-chain-solution-ethereum-plasma-mvp
+    * [Ethereum Plasma MVP Overview](https://youtu.be/jTc_2tyT_lY)
+    * [스케일링 해결책 - 4부 Side chain Solution - Ethereum - Plasma mvp
+](https://steemit.com/coinkorea/@wansoon16/3-side-chain-solution-ethereum-plasma-mvp)
   - [ ] 샤딩 (Sharding)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=1494&page=1&cate=IN100)
 
@@ -25,26 +27,28 @@
       * 비용/확장성 : 트랜잭션 검증 시 채굴자에게 지불해야되는 비용이 발생. 초당 처리할 수 있는 트랜잭션의 수가 너무 적다.
     * 추가로 스마트 컨트랙트의 조건이 블록체인 상에서 해결할 수 없는 경우 (실제 환율, 경기 결과, 날씨 정보 등)에도 사용된다.
   * 참고 자료
-    * http://rtwire.com/blog/2015/1/21/off-chain-transactions
-    * https://blog.stephantual.com/what-are-state-channels-32a81f7accab
-    * https://themerkle.com/what-is-an-off-chain-bitcoin-transaction/
-    * https://www.8wilson.com/blog/2018/1/12/on-chain-vs-off-chain
-    * https://medium.com/@liquidity.network/understanding-off-chain-transactions-in-blockchain-for-fun-and-profit-591e7e27ccc0
-    * https://bitcoin.stackexchange.com/questions/63375/what-is-the-difference-between-on-chain-scaling-and-off-chain-scaling
+    * [OFF-CHAIN TRANSACTIONS](http://rtwire.com/blog/2015/1/21/off-chain-transactions)
+    * [What is an Off-chain Bitcoin Transaction?](https://themerkle.com/what-is-an-off-chain-bitcoin-transaction/)
+    * [On Chain vs Off Chain](https://www.8wilson.com/blog/2018/1/12/on-chain-vs-off-chain)
+    * [Understanding off-chain transactions in blockchain for fun and profit](https://medium.com/@liquidity.network/understanding-off-chain-transactions-in-blockchain-for-fun-and-profit-591e7e27ccc0)
+    * [What is the difference between on-chain scaling and off-chain scaling?](https://bitcoin.stackexchange.com/questions/63375/what-is-the-difference-between-on-chain-scaling-and-off-chain-scaling)
 - [ ] 오프 체인 트랜잭션 처리 방법
   - [ ] Payment Channels
     * 예 : 라이트닝 네트워크, 라이덴 네트워크
     * 참고 자료
-      * https://bitcoin.org/en/developer-guide#micropayment-channel
-      * https://medium.com/@jjgjoojis/%EC%98%A4%ED%94%84%EC%B2%B4%EC%9D%B8-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A7%80%EB%B6%88-%EC%B1%84%EB%84%90-11ac8cdfac8a
+      * [Micropayment Channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
+      * [What are State Channels?](https://blog.stephantual.com/what-are-state-channels-32a81f7accab)
+      * [오프체인 트랜잭션 — 지불 채널](https://medium.com/@jjgjoojis/%EC%98%A4%ED%94%84%EC%B2%B4%EC%9D%B8-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A7%80%EB%B6%88-%EC%B1%84%EB%84%90-11ac8cdfac8a)
   - [ ] [Sidechains](https://blockstream.com/technology/sidechains.pdf)
     * 예 : 플라즈마
     * 참고 자료
-      * http://www.seunghwanhan.com/2016/07/sidechain.html
-      * https://blockstream.com/technology/#sidechains
+      * [사이드체인 (Sidechain)](http://www.seunghwanhan.com/2016/07/sidechain.html)
+      * [Advancing the Art of Blockchain Technology](https://blockstream.com/technology/#sidechains)
+      * [사이드 체인이란 무엇인가요](https://steemit.com/kr/@twinbraid/mdbfz)
+      * [대안 체인과 사이드 체인은 뭘까](http://www.sciencetimes.co.kr/?news=%EB%8C%80%EC%95%88-%EC%B2%B4%EC%9D%B8%EA%B3%BC-%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%B2%B4%EC%9D%B8%EC%9D%80-%EB%AD%98%EA%B9%8C)
     - [ ] 차일드 체인 (Child-chain)
-      * https://www.jelurida.com/child-chains-and-side-chains
-    - [ ] 댑 체인 (DAppChain)(https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa)
+      * [Child Chains and Side Chains](https://www.jelurida.com/child-chains-and-side-chains)
+    - [ ] [DAppChains: 사이드체인을 통한 이더리움 DApp 확장](https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa)
     - [ ] 체인 상호 운영성(Chain Interoperability)
       * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
   - [ ] Credit-Based Solutions
