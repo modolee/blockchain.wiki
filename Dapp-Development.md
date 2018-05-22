@@ -4,7 +4,7 @@
 ### 블록체인 노드
 * [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
 * [Parity](https://www.parity.io/) - Public & Private Network
-* [Ganache](http://truffleframework.com/ganache/) - Local Network
+* [Ganache](http://truffleframework.com/ganache/) - Virtual Network
 ### Dapp 브라우저 & 지갑
 * [Mist](https://github.com/ethereum/mist)
 * [Ethereum Wallet](https://wallet.ethereum.org/)
