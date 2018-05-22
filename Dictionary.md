@@ -3,6 +3,7 @@
 - [ ] 확장성 문제 해결책
   - [ ] [라이트닝 네트워크 (Lightning Network)](https://lightning.network/)
     * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=685&page=4&cate=IN100)
+    * [라이트닝 네트워크 시각화 페이지](https://lnmainnet.gaben.win/)
   - [ ] [라이덴 네트워크 (Raiden Network)](https://raiden.network/)
     * [Raiden Network in a Nutshell](https://youtu.be/R1tIy1XgdPw)
     * [Raiden Network - Basic Mechanics](https://youtu.be/1wAbCnD-M_I)
