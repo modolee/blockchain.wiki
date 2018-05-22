@@ -74,4 +74,7 @@
   - [ ] 온라인 지갑 (Online wallet)
   - [ ] 거래소 지갑 (Exchange wallet)
 
+- [ ] 오라클 문제
+  - [ ] [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
+
 - [ ] 기타
