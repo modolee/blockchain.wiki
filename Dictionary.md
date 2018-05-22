@@ -57,6 +57,9 @@
       * [Advancing the Art of Blockchain Technology](https://blockstream.com/technology/#sidechains)
       * [사이드 체인이란 무엇인가요](https://steemit.com/kr/@twinbraid/mdbfz)
       * [대안 체인과 사이드 체인은 뭘까](http://www.sciencetimes.co.kr/?news=%EB%8C%80%EC%95%88-%EC%B2%B4%EC%9D%B8%EA%B3%BC-%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%B2%B4%EC%9D%B8%EC%9D%80-%EB%AD%98%EA%B9%8C)
+      * [What are Sidechains?](https://hackernoon.com/what-are-sidechains-1c45ea2daf3)
+      * [What exactly are sidechains?](https://www.quora.com/What-exactly-are-sidechains-blockchain)
+      * [Explaining Side Chains, The Next Breakthrough In Blockchain](https://www.forbes.com/sites/shermanlee/2018/02/07/explaining-side-chains-the-next-breakthrough-in-blockchain/#731a319b52eb)
   - [ ] 차일드 체인 (Childchains)
     * 예 : 플라즈마 (사이드 체인인 줄 알았는데, 플라즈마 논문에서 **Plasma is not a federated sidechain** 이라고 쓰여 있고 child blockchain, child chain 등의 단어를 사용한다.)
     * 참고 자료
