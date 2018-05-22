@@ -40,7 +40,7 @@
     * 예 : 플라즈마
     * 참고 자료
       * http://www.seunghwanhan.com/2016/07/sidechain.html
-      * 
+      * https://blockstream.com/technology/#sidechains
   - [ ] Credit-Based Solutions
     - [ ] Trusted Third Parties
     - [ ] Auditing
