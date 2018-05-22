@@ -2,16 +2,20 @@
 
 - [ ] 확장성 문제 해결책
   - [ ] [라이트닝 네트워크 (Lightning Network)](https://lightning.network/)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=685&page=4&cate=IN100)
   - [ ] [라이덴 네트워크 (Raiden Network)](https://raiden.network/)
     * [Raiden Network in a Nutshell](https://youtu.be/R1tIy1XgdPw)
     * [Raiden Network - Basic Mechanics](https://youtu.be/1wAbCnD-M_I)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=963&page=3&cate=IN100)
   - [ ] [플라즈마 (Plasma)](http://plasma.io/)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=926&page=3&cate=IN100)
   - [ ] 샤딩 (Sharding)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=1494&page=1&cate=IN100)
 
-- [ ] 트랜잭션의 종류
-  - [ ] 온 체인 트랜잭션 (On-chain Transaction)
+- [x] 트랜잭션의 종류
+  - [x] 온 체인 트랜잭션 (On-chain Transaction)
     * 단일(메인) 블록체인 네트워크 내에서 발생하는 트랜잭션
-  - [ ] 오프 체인 트랜잭션 (Off-chain Transaction)
+  - [x] 오프 체인 트랜잭션 (Off-chain Transaction)
     * 메인 블록체인이 아닌 곳 (사이드 체인, 차일드 체인과 같은 메인 블록체인의 하위 블록체인 네트워크 일 수도 있고, 아예 블록체인이 아닌 네트워크 일수도 있다.)에서 발생하는 트랜잭션
     * [Off-Chain Transaction](https://en.bitcoin.it/wiki/Off-Chain_Transactions) - 비트코인 위키
   * 참고 자료
@@ -28,10 +32,16 @@
     - [ ] Trusted Third Parties
     - [ ] Auditing
     - [ ] Proving Fraud
-  
-- [ ] 차일드 체인 (Child-chain)
-- [ ] 체인 상호 운영성(Chain Interoperability)
-  * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
+
+- [ ] 관련 기술
+  - [ ] HTLC (Hashed Time Lock Contract)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=375&page=5&cate=IN100)
+  - [ ] 아토믹 스왑 (Atomic Swap)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=683&page=4&cate=IN100)
+  - [ ] 다중 서명 (Multi-signature)
+  - [ ] 차일드 체인 (Child-chain)
+  - [ ] 체인 상호 운영성(Chain Interoperability)
+    * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
 
 - [ ] 포크 (Fork)
   - [ ] 우연한 포크 (Accidental fork)
@@ -39,9 +49,11 @@
     - [ ] 소프트 포크 (Soft fork)
     - [ ] 하드 포크 (Hard fork)
 
-- [ ] 합의 알고리즘 (Consensus algorithm)
+- [ ] 합의 알고리즘 (Consensus algorithm) - [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=230&page=7&cate=IN100)
   - [ ] 작업 증명, PoW (Proof of Work)
+    * [블록 미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=234&page=7&cate=IN100)
   - [ ] 지분 증명, PoS (Proof of Stake)
+    * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=386&page=5&cate=IN100)
   - [ ] 위임 지분 증명, DPos (Delegated Proof of Stake)
   - [ ] 소실 증명, PoB (Proof of Burn)
   
@@ -54,6 +66,3 @@
   - [ ] 거래소 지갑 (Exchange wallet)
 
 - [ ] 기타
-  - [ ] HTLC (Hashed Time Lock Contract)
-  - [ ] 아토믹 스왑 (Atomic Swap)
-  - [ ] 다중 서명 (Multi-signature)
