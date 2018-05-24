@@ -46,6 +46,9 @@
       * [Micropayment Channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
       * [What are State Channels?](https://blog.stephantual.com/what-are-state-channels-32a81f7accab)
       * [오프체인 트랜잭션 — 지불 채널](https://medium.com/@jjgjoojis/%EC%98%A4%ED%94%84%EC%B2%B4%EC%9D%B8-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A7%80%EB%B6%88-%EC%B1%84%EB%84%90-11ac8cdfac8a)
+      * [Understanding Payment Channels](https://blog.chainside.net/understanding-payment-channels-4ab018be79d4)
+      * [Payment Channels Explained — What They Are & Why They’re Important
+](https://blog.altcoin.io/payment-channels-explained-what-they-are-why-theyre-important-82d5046f073c)
   - [ ] [사이드 체인(Sidechains)](https://blockstream.com/technology/sidechains.pdf)
     - [ ] [DAppChains: 사이드체인을 통한 이더리움 DApp 확장](https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa)
       * [Million-User DApps on Ethereum : An Introduction to Application-specific Sidechains](https://medium.com/loom-network/million-user-dapps-on-ethereum-an-introduction-to-application-specific-sidechains-c0fdc288c5e5)
