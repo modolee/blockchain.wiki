@@ -30,3 +30,4 @@
 * [Ethereum Development Walkthrough](https://hackernoon.com/@dev_zl) - dev_zl
 * [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
 * [Truffle, Node.js, React.js를 이용한 dApp 개발](https://steemit.com/@dangen) - 손당근
+* [Top Solidity Tutorials](https://medium.com/coinmonks/top-solidity-tutorials-4e7adcacced8) - Gaurav Agrawal
