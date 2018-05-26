@@ -19,6 +19,7 @@
 ](https://steemit.com/coinkorea/@wansoon16/3-side-chain-solution-ethereum-plasma-mvp)
       * [Construction of a Plasma Chain 0x1](https://blog.omisego.network/construction-of-a-plasma-chain-0x1-614f6ebd1612)
       * [Plasma in 10 minutes](https://medium.com/chain-cloud-company-blog/plasma-in-10-minutes-c856da94e339)
+      * [What is OmiseGO & The Plasma Protocol?](https://blockgeeks.com/guides/what-is-omisego-the-plasma-protocol/)
   - [ ] 샤딩 (Sharding)
     * 참고 자료
       * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=1494&page=1&cate=IN100)
@@ -50,12 +51,9 @@
       * [Payment Channels Explained — What They Are & Why They’re Important
 ](https://blog.altcoin.io/payment-channels-explained-what-they-are-why-theyre-important-82d5046f073c)
   - [ ] [사이드 체인(Sidechains)](https://blockstream.com/technology/sidechains.pdf)
-    - [ ] [DAppChains: 사이드체인을 통한 이더리움 DApp 확장](https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa)
-      * [Million-User DApps on Ethereum : An Introduction to Application-specific Sidechains](https://medium.com/loom-network/million-user-dapps-on-ethereum-an-introduction-to-application-specific-sidechains-c0fdc288c5e5)
-    - [ ] 체인 상호 운영성(Chain Interoperability)
-      * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
-    * 예 : DAppChains
+    * 예 : Loom Network's sidechains ([DAppChains](https://medium.com/loom-network/million-user-dapps-on-ethereum-an-introduction-to-application-specific-sidechains-c0fdc288c5e5), [ZombieChain](https://medium.com/loom-network/announcing-zombiechain-an-eos-like-dpos-sidechain-for-ethereum-dapps-e0eba6c244da))
     * 참고 자료
+      * [DAppChains: 사이드체인을 통한 이더리움 DApp 확장](https://medium.com/loom-network-korean/dappchains-%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B2%B4%EC%9D%B8%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%ED%99%95%EC%9E%A5-f35f82b97aaa)
       * [사이드체인 (Sidechain)](http://www.seunghwanhan.com/2016/07/sidechain.html)
       * [Advancing the Art of Blockchain Technology](https://blockstream.com/technology/#sidechains)
       * [사이드 체인이란 무엇인가요](https://steemit.com/kr/@twinbraid/mdbfz)
@@ -63,6 +61,11 @@
       * [What are Sidechains?](https://hackernoon.com/what-are-sidechains-1c45ea2daf3)
       * [What exactly are sidechains?](https://www.quora.com/What-exactly-are-sidechains-blockchain)
       * [Explaining Side Chains, The Next Breakthrough In Blockchain](https://www.forbes.com/sites/shermanlee/2018/02/07/explaining-side-chains-the-next-breakthrough-in-blockchain/#731a319b52eb)
+  - [ ] 인터 체인(Interchains)
+    * 예 : COSMOS, ICON, AION
+    * 참고 자료
+      * [Chain Interoperability](https://static1.squarespace.com/static/55f73743e4b051cfcc0b02cf/t/5886800ecd0f68de303349b1/1485209617040/Chain+Interoperability.pdf) - Vitalik Buterin
+      * [인터체인 프로젝트 비교](https://medium.com/@matthewminseokkim/%EC%9D%B8%ED%84%B0%EC%B2%B4%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B9%84%EA%B5%90-2f1251163c1e)
   - [ ] 차일드 체인 (Childchains)
     * 예 : 플라즈마 (사이드 체인인 줄 알았는데, 플라즈마 논문에서 **Plasma is not a federated sidechain** 이라고 쓰여 있고 child blockchain, child chain 등의 단어를 사용한다.)
     * 참고 자료
