@@ -40,13 +40,7 @@
   - [ ] 위임 지분 증명, DPos (Delegated Proof of Stake)
   - [ ] 소실 증명, PoB (Proof of Burn)
   
-- [ ] 지갑 (Wallet)
-  - [ ] 핫 월렛 (Hot wallet)
-  - [ ] 콜드 월렛 (Cold wallet)
-  - [ ] 종이 지갑 (Paper wallet)
-  - [ ] 하드웨어 지갑 (H/W wallet)
-  - [ ] 온라인 지갑 (Online wallet)
-  - [ ] 거래소 지갑 (Exchange wallet)
+- [ ] [지갑 (Wallet)](https://github.com/modolee/blockchain/wiki/Wallet)
 
 - [ ] 오라클 문제
   - [ ] [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
