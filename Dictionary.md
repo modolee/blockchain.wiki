@@ -45,7 +45,7 @@
 - [ ] 오라클 문제
   - [ ] [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
 
-- [] ICO (Initial Coin Offering) / TGE(Token Generation Event)
+- [ ] ICO (Initial Coin Offering) / TGE(Token Generation Event)
   - 투자 종료 조건
     * 소프트 캡 (Soft Cap.)
       * 목표 금액을 넘어선 후 약정된 기간이 지나면 종료
