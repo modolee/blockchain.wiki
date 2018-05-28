@@ -45,4 +45,16 @@
 - [ ] 오라클 문제
   - [ ] [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
 
+- [] ICO (Initial Coin Offering) / TGE(Token Generation Event)
+  - 투자 종료 조건
+    * 소프트 캡 (Soft Cap.)
+      * 목표 금액을 넘어선 후 약정된 기간이 지나면 종료
+    * 하드 캡 (Hard Cap.)
+      * 제시한 투자금액이 달성되면 종료
+    * 히든 캡 (Hidden Cap.)
+      * 투자금 목표치를 공개하지 않는 방식
+  * 참고 자료
+    * [프리세일, 메인세일, 프라이빗세일 이란?](http://amust.tistory.com/54)
+    * [ICO 절차 및 용어](https://tokenpost.kr/terms/11543)
+
 - [ ] 기타
