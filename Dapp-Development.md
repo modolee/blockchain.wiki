@@ -15,6 +15,7 @@
   * Ethereum Wallet = wallet
   * [The Ethereum Wallet – May 2018 review](https://www.finder.com/ethereum-wallet-review)
 * [MetaMask](https://metamask.io/)
+  * [메타마스크 설명](https://medium.com/@weekly.teckle/%EB%A9%94%ED%83%80%EB%A7%88%EC%8A%A4%ED%81%AC-e7392e34c0be)
 ### API
 * [Web3.js](https://github.com/ethereum/web3.js/)
 ### 프레임워크 & 라이브러리
@@ -26,9 +27,21 @@
 * [EthFiddle](https://ethfiddle.com/)
   * 코드 작성만 가능
 
+### 개발 언어
+* [Solidity](http://solidity.readthedocs.io)
+  * [한글 번역 페이지](http://solidity-kr.readthedocs.io)
+
+* [Vyper](https://vyper.readthedocs.io)
+  * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
+
 ## 개발 튜토리얼
 * [초보자들을 위한 이더리움 DApp 만들기](https://medium.com/@weekly.teckle/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%EB%A7%8C%EB%93%A4%EA%B8%B0-c6ddb0c6651d) - Teckle
 * [Ethereum Development Walkthrough](https://hackernoon.com/@dev_zl) - dev_zl
 * [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
 * [Truffle, Node.js, React.js를 이용한 dApp 개발](https://steemit.com/@dangen) - 손당근
 * [Top Solidity Tutorials](https://medium.com/coinmonks/top-solidity-tutorials-4e7adcacced8) - Gaurav Agrawal
+
+## Smart Contract 보안
+* [Smart Contract 해킹 사건 분석 & 개발 방법](https://www.youtube.com/watch?v=nSAq-VRCck0)
+* [Parity Multisig Wallet 동결과 EIP999](https://medium.com/haechi-labs/parity-multisig-wallet-%EB%8F%99%EA%B2%B0%EA%B3%BC-eip999-4dc303cd8e27)
+* [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9)
