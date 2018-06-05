@@ -18,6 +18,7 @@
   * [메타마스크 설명](https://medium.com/@weekly.teckle/%EB%A9%94%ED%83%80%EB%A7%88%EC%8A%A4%ED%81%AC-e7392e34c0be)
 ### API
 * [Web3.js](https://github.com/ethereum/web3.js/)
+  * [공식 매뉴얼](https://github.com/ethereum/wiki/wiki/JavaScript-API)
 ### 프레임워크 & 라이브러리
 * [Truffle](http://truffleframework.com/)
 * [OpenZeppelin](https://openzeppelin.org/)
