@@ -41,8 +41,15 @@
 * [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
 * [Truffle, Node.js, React.js를 이용한 dApp 개발](https://steemit.com/@dangen) - 손당근
 * [Top Solidity Tutorials](https://medium.com/coinmonks/top-solidity-tutorials-4e7adcacced8) - Gaurav Agrawal
+* Full Stack Hello World Voting Ethereum Dapp Tutorial
+  * [Part1](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2)
+  * [Part2](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-2-30b3d335aa1f)
+  * [Part3](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-3-331c2712c9df)
 
 ## Smart Contract 보안
-* [Smart Contract 해킹 사건 분석 & 개발 방법](https://www.youtube.com/watch?v=nSAq-VRCck0)
-* [Parity Multisig Wallet 동결과 EIP999](https://medium.com/haechi-labs/parity-multisig-wallet-%EB%8F%99%EA%B2%B0%EA%B3%BC-eip999-4dc303cd8e27)
-* [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9)
+* [Onther Inc.](https://medium.com/onther-tech)
+  * [Onther DevCon0](https://github.com/modolee/blockchain/wiki/Onther-Devcon0)
+* [Haechi Labs](https://medium.com/haechi-labs)
+  * [Haechi Lab Seminar #1](https://github.com/modolee/blockchain/wiki/Haechi-Labs-Seminar-1)
+  * [Parity Multisig Wallet 동결과 EIP999](https://medium.com/haechi-labs/parity-multisig-wallet-%EB%8F%99%EA%B2%B0%EA%B3%BC-eip999-4dc303cd8e27)
+  * [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9)
