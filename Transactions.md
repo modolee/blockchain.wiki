@@ -15,7 +15,7 @@
     * [Understanding off-chain transactions in blockchain for fun and profit](https://medium.com/@liquidity.network/understanding-off-chain-transactions-in-blockchain-for-fun-and-profit-591e7e27ccc0)
     * [What is the difference between on-chain scaling and off-chain scaling?](https://bitcoin.stackexchange.com/questions/63375/what-is-the-difference-between-on-chain-scaling-and-off-chain-scaling)
 - [ ] 오프 체인 트랜잭션 처리 방법
-  - [ ] Payment Channels
+  - [ ] State Channels
     * 예 : 라이트닝 네트워크, 라이덴 네트워크
     * 참고 자료
       * [Micropayment Channel](https://bitcoin.org/en/developer-guide#micropayment-channel)
