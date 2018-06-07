@@ -37,6 +37,8 @@
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
 
 ## 개발 튜토리얼
+* [크립토 좀비](https://cryptozombies.io)
+  * 크립토 키티의 아류작이 아닌 좀비 게임을 만드는 과정을 통해서 Solidity를 학습할 수 있는 서비스
 * [초보자들을 위한 이더리움 DApp 만들기](https://medium.com/@weekly.teckle/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%EB%A7%8C%EB%93%A4%EA%B8%B0-c6ddb0c6651d) - Teckle
 * [Ethereum Development Walkthrough](https://hackernoon.com/@dev_zl) - dev_zl
 * [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
@@ -55,3 +57,11 @@
   * [Haechi Lab Seminar #1](https://github.com/modolee/blockchain/wiki/Haechi-Labs-Seminar-1)
   * [Parity Multisig Wallet 동결과 EIP999](https://medium.com/haechi-labs/parity-multisig-wallet-%EB%8F%99%EA%B2%B0%EA%B3%BC-eip999-4dc303cd8e27)
   * [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9)
+* [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(상)](https://youtu.be/KMaURu9FC-U) - 코인사이트
+* [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(하)](https://youtu.be/A5mYsFsypms) - 코인사이트
+
+## 다양한 Dapp
+* [크립토 키티](https://www.cryptokitties.co/)
+  * 이더리움 네트워크에 엄청난 부하를 만들었던 최초의 성공(?)적인 게임
+* [opensea](https://opensea.io/assets)
+  * 크립토 키티와 같이 ERC721로 만들어진 게임 자산을 거래하는 마켓 플레이스
