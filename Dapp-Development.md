@@ -49,6 +49,7 @@
   * [Part2](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-2-30b3d335aa1f)
   * [Part3](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-3-331c2712c9df)
 * [Zastrin 간단한 이더리움 기반 투표 무료 강의](https://kr.zastrin.com/courses/4/lessons/1-1)
+* [블럭체인.데브](http://blockchaindev.kr/board/ethereum)
 
 ## Smart Contract 보안
 * [Onther Inc.](https://medium.com/onther-tech)
