@@ -12,6 +12,7 @@
     * [블록체인 혁명과 콘텐츠 비즈니스의 기회](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_for_content_industy.pdf)
     * [블록체인 비즈니스의 거의 모든 것](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_Business_101_Chain_Partners.pdf)
     * [블록체인은 현재 어디쯤 와있나?](https://charlespyo.com/2017/11/16/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%9D%80-%ED%98%84%EC%9E%AC-%EC%96%B4%EB%94%94%EC%AF%A4-%EC%99%80%EC%9E%88%EB%82%98/)
+* [블록체인-암호화폐-ICO-토큰은 어떻게 연결되는 걸까?](https://outstanding.kr/tokenico20170117/) - 아웃스탠딩
 
 ## 팟캐스트
 * [블록킹](http://www.podbbang.com/ch/14913) - 팟빵
