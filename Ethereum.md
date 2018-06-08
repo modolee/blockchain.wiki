@@ -26,6 +26,7 @@
 * [이더리움 공식 위키](https://github.com/ethereum/wiki/wiki)
 * [이더리움 개념 정리](https://github.com/modolee/blockchain/blob/master/ethereum/summary.md) - modolee
 * [How does Ethereum work, anyway?](https://medium.com/@preethikasireddy/how-does-ethereum-work-anyway-22d1df506369)
+* [블록체인 확장성 솔루션 관련 글](https://medium.com/decipher-media) - 서울대학교 블록체인 학회 Decipher
 
 ## 실습 도구
 * [Etherscan.io](https://etherscan.io/)
