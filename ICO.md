@@ -1,0 +1,1 @@
+* [스위스 ICO 가이드 라인](https://www.google.co.kr/amp/s/coinvedi.com/switzerland-enacts-ico-guidelines/amp/?source=images)
