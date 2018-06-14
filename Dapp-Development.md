@@ -53,6 +53,8 @@
 * [블럭체인.데브](http://blockchaindev.kr/board/ethereum)
 
 ## Smart Contract 보안
+* [Ethernaut](https://ethernaut.zeppelin.solutions)
+  - OpenZeppelin에서 만든 Solidity 취약점 공격 게임을 통해서 배우는 서비스
 * [Onther Inc.](https://medium.com/onther-tech)
   * [Onther DevCon0](https://github.com/modolee/blockchain/wiki/Onther-Devcon0)
 * [Haechi Labs](https://medium.com/haechi-labs)
