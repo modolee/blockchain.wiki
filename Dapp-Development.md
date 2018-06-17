@@ -33,7 +33,7 @@
 * [Solidity](http://solidity.readthedocs.io)
   * [한글 번역 페이지](http://solidity-kr.readthedocs.io)
   * [Solidity Bits— storage vs. memory](https://medium.com/coinmonks/solidity-bits-storage-vs-memory-a54a650ea4ff)
-  * [Solidity comment standard](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
+  * [Solidity 주석 표준](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
 
 * [Vyper](https://vyper.readthedocs.io)
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
