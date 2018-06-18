@@ -25,9 +25,7 @@
 * [OpenZeppelin](https://openzeppelin.org/)
 ### Online IDE
 * [Remix](https://remix.ethereum.org)
-  * 코드 작성 및 배포 가능
 * [EthFiddle](https://ethfiddle.com/)
-  * 코드 작성만 가능
 
 ### 개발 언어
 * [Solidity](http://solidity.readthedocs.io)
