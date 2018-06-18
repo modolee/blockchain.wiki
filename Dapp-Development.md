@@ -9,10 +9,10 @@
 * [Mist](https://github.com/ethereum/mist)
 * [Ethereum Wallet](https://wallet.ethereum.org/)
   * [Mist랑 Ethereum Wallet이랑 무슨 차이인가?](https://ethereum.stackexchange.com/questions/21523/ethereum-wallet-vs-mist-vs-testnet-vs-mainnet?rq=1)
-  * Mist, Ethereum Wallet 모두 wallet을 포함하고 있는 Dapp browser이다. 
-  * Ethereum Wallet은 오직 the ethereum wallet Dapp만 돌릴 수 있다.
-  * Mist = wallet + Dapp browser
-  * Ethereum Wallet = wallet
+    * Mist, Ethereum Wallet 모두 wallet을 포함하고 있는 Dapp browser이다. 
+    * Ethereum Wallet은 오직 the ethereum wallet Dapp만 돌릴 수 있다.
+    * Mist = wallet + Dapp browser
+    * Ethereum Wallet = wallet
   * [The Ethereum Wallet – May 2018 review](https://www.finder.com/ethereum-wallet-review)
 * [MetaMask](https://metamask.io/)
   * [메타마스크 설명](https://medium.com/@weekly.teckle/%EB%A9%94%ED%83%80%EB%A7%88%EC%8A%A4%ED%81%AC-e7392e34c0be)
@@ -32,6 +32,8 @@
   * [한글 번역 페이지](http://solidity-kr.readthedocs.io)
   * [Solidity Bits— storage vs. memory](https://medium.com/coinmonks/solidity-bits-storage-vs-memory-a54a650ea4ff)
   * [Solidity 주석 표준](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
+  * [Github에 Solidity style 적용하기](https://delegatecall.com/questions/github-syntax-highlight-for-solidity-files-f446ecef-5c49-43d4-8eb0-120a439a0ee7)
+    * github 저장소 최상단에 .gitattributes 파일을 만들고, `*.sol linguist-language=Solidity` 를 추가한다.
 
 * [Vyper](https://vyper.readthedocs.io)
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
