@@ -43,6 +43,7 @@
 ## 개발 튜토리얼
 * [크립토 좀비](https://cryptozombies.io)
   * 크립토 키티의 아류작이 아닌 좀비 게임을 만드는 과정을 통해서 Solidity를 학습할 수 있는 서비스
+  * [크립토좀비 요약 내용[1 ~ 6장]](http://javaexpert.tistory.com/927)
 * [초보자들을 위한 이더리움 DApp 만들기](https://medium.com/@weekly.teckle/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-dapp-%EB%A7%8C%EB%93%A4%EA%B8%B0-c6ddb0c6651d) - Teckle
 * [Ethereum Development Walkthrough](https://hackernoon.com/@dev_zl) - dev_zl
 * [Solidity 튜토리얼](https://medium.com/@yoonjae) - Yoonjae Yoo
