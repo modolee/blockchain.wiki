@@ -5,6 +5,7 @@
 * [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
 * [Parity](https://www.parity.io/) - Public & Private Network
 * [Ganache](http://truffleframework.com/ganache/) - Virtual Network
+  * [Smart Contract 개발을 위한 환경 세팅 (Remix, Ganache)](https://steemit.com/kr-dev/@modolee/ethereum-smart-contract-remix-ganache)
 ### Dapp 브라우저 & 지갑
 * [Mist](https://github.com/ethereum/mist)
 * [Ethereum Wallet](https://wallet.ethereum.org/)
