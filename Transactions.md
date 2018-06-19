@@ -1,3 +1,5 @@
+* [스팀잇 정리 글 - 온 체인(Onchain), 오프 체인(Offchain)이 무엇인가?](https://steemit.com/kr-dev/@modolee/onchain-offchain)
+
 - [x] 트랜잭션의 종류
   - [x] 온 체인 트랜잭션 (On-chain Transaction)
     * 단일(메인) 블록체인 네트워크 내에서 발생하는 트랜잭션
