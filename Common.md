@@ -14,7 +14,13 @@
     * [블록체인은 현재 어디쯤 와있나?](https://charlespyo.com/2017/11/16/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%9D%80-%ED%98%84%EC%9E%AC-%EC%96%B4%EB%94%94%EC%AF%A4-%EC%99%80%EC%9E%88%EB%82%98/)
 * [블록체인-암호화폐-ICO-토큰은 어떻게 연결되는 걸까?](https://outstanding.kr/tokenico20170117/) - 아웃스탠딩
 * [Cryptoeconomics 101](https://medium.com/onther-tech/cryptoeconomics-101-9d9fcc226cb5)
-* [블록체인 생태계 플레이어(Player)들 간의 역할 지도](http://verticalplatform.kr/archives/10015)
+* [Vertial Platform](http://verticalplatform.kr/)
+  * [블록체인 생태계 플레이어(Player)들 간의 역할 지도](http://verticalplatform.kr/archives/10015)
+  * [합의 알고리즘의 발전과 진화방향](http://verticalplatform.kr/archives/9984)
+  * [블록체인(On-Chain)과 외부 세계(Off-Chain)를 이어주는 가교 ‘오라클(Oracle)’](http://verticalplatform.kr/archives/10000)
+  * [스타트업의 일반적 ICO 프로세스](http://verticalplatform.kr/archives/9772)
+  * [블록체인 비즈니스 추진여부를 판단하려면?-블록체인 Decision Tree로 판단하라](http://verticalplatform.kr/archives/9970)
+  * [토큰세일(ICO)의 구조와 핵심평가요소](http://verticalplatform.kr/archives/9814)
 ## 팟캐스트
 * [블록킹](http://www.podbbang.com/ch/14913) - 팟빵
   * 기린, 길벗, 체스 세 분이 진행하시는 인터넷 방송. 다소 욕설이 섞여 있긴하지만 어려운 내용을 쉽게 풀어준다.
