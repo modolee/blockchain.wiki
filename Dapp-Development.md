@@ -34,6 +34,7 @@
   * [Solidity 주석 표준](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
   * [Github에 Solidity style 적용하기](https://delegatecall.com/questions/github-syntax-highlight-for-solidity-files-f446ecef-5c49-43d4-8eb0-120a439a0ee7)
     * github 저장소 최상단에 .gitattributes 파일을 만들고, `*.sol linguist-language=Solidity` 를 추가한다.
+  * [Proxy Patterns](https://blog.zeppelinos.org/proxy-patterns/)
 
 * [Vyper](https://vyper.readthedocs.io)
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
