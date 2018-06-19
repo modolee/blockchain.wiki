@@ -57,7 +57,11 @@
 
 ## Smart Contract 보안
 * [Ethernaut](https://ethernaut.zeppelin.solutions)
-  - OpenZeppelin에서 만든 Solidity 취약점 공격 게임을 통해서 배우는 서비스
+  * OpenZeppelin에서 만든 Solidity 취약점 공격 게임을 통해서 배우는 서비스
+  * [Ethernaut 소개](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut)
+  * [Level 0.Hello Ethernaut 풀이](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-0-hello-ethenaut)
+  * [Level 1.Fallback](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-1-fallback)
+
 * [Onther Inc.](https://medium.com/onther-tech)
   * [Onther DevCon0](https://github.com/modolee/blockchain/wiki/Onther-Devcon0)
 * [Haechi Labs](https://medium.com/haechi-labs)
@@ -70,5 +74,7 @@
 ## 다양한 Dapp
 * [크립토 키티](https://www.cryptokitties.co/)
   * 이더리움 네트워크에 엄청난 부하를 만들었던 최초의 성공(?)적인 게임
-* [opensea](https://opensea.io/assets)
+* [OpenSea](https://opensea.io/assets)
   * 크립토 키티와 같이 ERC721로 만들어진 게임 자산을 거래하는 마켓 플레이스
+* [State of the DApps](https://www.stateofthedapps.com/)
+  * 이더리움 네트워크에서 동작하고 있는 Dapp 리스트
