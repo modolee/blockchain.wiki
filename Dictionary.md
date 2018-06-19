@@ -20,6 +20,7 @@
       * [Construction of a Plasma Chain 0x1](https://blog.omisego.network/construction-of-a-plasma-chain-0x1-614f6ebd1612)
       * [Plasma in 10 minutes](https://medium.com/chain-cloud-company-blog/plasma-in-10-minutes-c856da94e339)
       * [What is OmiseGO & The Plasma Protocol?](https://blockgeeks.com/guides/what-is-omisego-the-plasma-protocol/)
+      * [Plasma 101](https://medium.com/onther-tech/plasma-101-lets-scale-with-cryptoeconomics-ee0c9fac4989)
   - [ ] 샤딩 (Sharding)
     * 참고 자료
       * [블록미디어 용어 정리](https://www.blockmedia.co.kr/news/article_view/?gCode=AB200&idx=1494&page=1&cate=IN100)
