@@ -63,15 +63,17 @@
   * [Ethernaut 소개](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut)
   * [Level 0.Hello Ethernaut 풀이](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-0-hello-ethenaut)
   * [Level 1.Fallback](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-1-fallback)
-
 * [Onther Inc.](https://medium.com/onther-tech)
   * [Onther DevCon0](https://github.com/modolee/blockchain/wiki/Onther-Devcon0)
 * [Haechi Labs](https://medium.com/haechi-labs)
   * [Haechi Lab Seminar #1](https://github.com/modolee/blockchain/wiki/Haechi-Labs-Seminar-1)
   * [Parity Multisig Wallet 동결과 EIP999](https://medium.com/haechi-labs/parity-multisig-wallet-%EB%8F%99%EA%B2%B0%EA%B3%BC-eip999-4dc303cd8e27)
   * [SmartMesh(ERC20) 스마트 컨트랙트 취약점 분석](https://medium.com/haechi-labs/smartmesh-erc20-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%BB%A8%ED%8A%B8%EB%9E%99%ED%8A%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B6%84%EC%84%9D-b84006c05dc9)
-* [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(상)](https://youtu.be/KMaURu9FC-U) - 코인사이트
-* [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(하)](https://youtu.be/A5mYsFsypms) - 코인사이트
+* 코인사이트 - 블록집착남
+  * [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(상)](https://youtu.be/KMaURu9FC-U) - 코인사이트
+  * [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(하)](https://youtu.be/A5mYsFsypms) - 코인사이트
+* Hakernoon
+  * [Smart Contract Security: Part 1 Reentrancy Attacks](https://hackernoon.com/smart-contract-security-part-1-reentrancy-attacks-ddb3b2429302) - The DAO 해킹의 원인 파악
 
 ## 다양한 Dapp
 * [크립토 키티](https://www.cryptokitties.co/)
