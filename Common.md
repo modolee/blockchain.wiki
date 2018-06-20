@@ -32,3 +32,7 @@
 ## 프로그래밍
 * [Develop a blockchain application from scratch in Python](https://www.ibm.com/developerworks/cloud/library/cl-develop-blockchain-app-in-python/index.html)
   * [전체 코드가 있는 Github](https://github.com/satwikkansal/ibm_blockchain)
+* [블록집착남] 블록체인, 제가 직접 만들어 보겠습니다 - 코인사이트
+  * [[블록집착남] 블록체인, 제가 직접 만들어 보겠습니다 (상)](https://youtu.be/Gno15LgVbcc)
+  * [[블록집착남] 블록체인, 제가 직접 만들어 보겠습니다 (하)](https://youtu.be/qoGioMHTEHs)
+  * [전체 코드가 있는 Github](https://github.com/tr0y-kim/ez_blockchain)
