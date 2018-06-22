@@ -36,6 +36,7 @@
 
 ## 궁금증
 * 블록은 왜 10분 마다 생성되는가?
-  * [Why do I have to wait 10 minutes before I can spend money I received](https://en.bitcoin.it/wiki/Help:FAQ#Why_do_I_have_to_wait_10_minutes_before_I_can_spend_money_I_received.3F) @ 비트코인 위키
-  * [The Mystery Behind Block Time - Prabath Siriwardena](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a) @ 미디엄
+  * [Why do I have to wait 10 minutes before I can spend money I received](https://en.bitcoin.it/wiki/Help:FAQ#Why_do_I_have_to_wait_10_minutes_before_I_can_spend_money_I_received.3F)
+  * [The Mystery Behind Block Time - Prabath Siriwardena](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a)
   * [왜 10분이나 걸리나요?](https://www.ddengle.com/board_FAQ/2844210)
+  * [비트코인 네트워크에서 블록 타임을 쉽게 줄이지 못하는 이유: 스테일 블록(Stale Block)은 무엇인가?](https://steemit.com/kr/@kim066/stale-block)
