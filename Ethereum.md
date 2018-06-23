@@ -28,6 +28,10 @@
 * [How does Ethereum work, anyway?](https://medium.com/@preethikasireddy/how-does-ethereum-work-anyway-22d1df506369)
 * [Life Cycle of an Ethereum Transaction](https://medium.com/blockchannel/life-cycle-of-an-ethereum-transaction-e5c66bae0f6e)
 * [블록체인 확장성 솔루션 관련 글](https://medium.com/decipher-media) - 서울대학교 블록체인 학회 Decipher
+* Loom Network - Sidechain으로 Ethereum의 Scalability 문제를 해결하기 위한 서비스를 제공하는 기업
+  * [공식 Medium](https://medium.com/loom-network)
+    * [Ethereum Will Be the Backbone of the New Internet](https://medium.com/loom-network/ethereum-will-be-the-backbone-of-the-new-internet-88718e08124f) - Ethereum의 문제점을 해결하기 위한 블록체인들이 나오고 있지만, Ethereum이 새로운 인터넷의 근본이 될 것이다는 내용의 글. 이 글을 읽고서 Ethereum의 대한 믿음과 Loom Network을 더 좋아하게 된 계기가 되었습니다.
+  * [한국 공식 Medium](https://medium.com/loom-network-korean)
 
 ## 실습 도구
 * [Etherscan.io](https://etherscan.io/)
