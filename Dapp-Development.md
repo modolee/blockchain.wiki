@@ -33,6 +33,7 @@
 * [Solidity](http://solidity.readthedocs.io)
   * [한글 번역 페이지](http://solidity-kr.readthedocs.io)
   * [Solidity Bits— storage vs. memory](https://medium.com/coinmonks/solidity-bits-storage-vs-memory-a54a650ea4ff)
+  * [Solidity 코딩 스타일 가이드](https://solidity.readthedocs.io/en/latest/style-guide.html)
   * [Solidity 주석 표준](https://github.com/ethereum/wiki/wiki/Ethereum-Natural-Specification-Format)
   * [Github에 Solidity style 적용하기](https://delegatecall.com/questions/github-syntax-highlight-for-solidity-files-f446ecef-5c49-43d4-8eb0-120a439a0ee7)
     * github 저장소 최상단에 .gitattributes 파일을 만들고, `*.sol linguist-language=Solidity` 를 추가한다.
