@@ -5,6 +5,8 @@
   * 화페와 돈의 차이를 시작으로 인플레이션 발생 원인, 달러가 찍어져 나오는 과정 등 화폐 체계의 문제점을 지적하는 내용
 * [블록체인의 개념](https://youtu.be/662wnupQ8fg) - TMook
 * [블록체인이 돈과 경제를 어떻게 변화시키고 있는가](https://www.ted.com/talks/don_tapscott_how_the_blockchain_is_changing_money_and_business?language=ko&utm_campaign=tedspread&utm_medium=referral&utm_source=tedcomshare) - 돈 탭스콧 @ TED
+* [DREAMPLUS 블록체인 아카데미](https://dreamplus.io/blockchain_academy)
+  * 'Blockchain at Berkeley'강의를 한국어 자막과 함께 제공. 강의 자료와 숙제도 있다.
 
 ## 글
   * 표철민 체인파트너스 대표
