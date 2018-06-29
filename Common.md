@@ -23,6 +23,9 @@
   * [스타트업의 일반적 ICO 프로세스](http://verticalplatform.kr/archives/9772)
   * [블록체인 비즈니스 추진여부를 판단하려면?-블록체인 Decision Tree로 판단하라](http://verticalplatform.kr/archives/9970)
   * [토큰세일(ICO)의 구조와 핵심평가요소](http://verticalplatform.kr/archives/9814)
+* [A REUTERS VISUAL GUIDE Blockchain explained](http://graphics.reuters.com/TECHNOLOGY-BLOCKCHAIN/010070P11GN/index.html)
+  * 그림으로 쉽게 풀이한 블록체인의 중요 개념들
+
 ## 팟캐스트
 * [블록킹](http://www.podbbang.com/ch/14913) - 팟빵
   * 기린, 길벗, 체스 세 분이 진행하시는 인터넷 방송. 다소 욕설이 섞여 있긴하지만 어려운 내용을 쉽게 풀어준다.
