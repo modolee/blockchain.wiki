@@ -31,6 +31,7 @@
 * Loom Network - Sidechain으로 Ethereum의 Scalability 문제를 해결하기 위한 서비스를 제공하는 기업
   * [공식 Medium](https://medium.com/loom-network)
     * [Ethereum Will Be the Backbone of the New Internet](https://medium.com/loom-network/ethereum-will-be-the-backbone-of-the-new-internet-88718e08124f) - Ethereum의 문제점을 해결하기 위한 블록체인들이 나오고 있지만, Ethereum이 새로운 인터넷의 근본이 될 것이다는 내용의 글. 이 글을 읽고서 Ethereum의 대한 믿음과 Loom Network을 더 좋아하게 된 계기가 되었습니다.
+    * [(번역글)새로운 인터넷의 백본이 될 이더리움](https://medium.com/loom-network-korean/%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9D%98-%EB%B0%B1%EB%B3%B8%EC%9D%B4-%EB%90%A0-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-5c76fc0a057b)
   * [한국 공식 Medium](https://medium.com/loom-network-korean)
 
 ## 실습 도구
