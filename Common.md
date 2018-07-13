@@ -35,6 +35,10 @@
 * [삼성SDS - 블록체인 분석 자료](https://www.samsungsds.com/global/support/resources?lang=ko&top=블록체인)
 * [디센터 밋업](https://meetup.decenter.kr/)
   * 블록체인 관련 행사 정보 (밋업, 교육 등)
+* [CryptoSlate](https://cryptoslate.com/)
+  * 다양한 블록체인 프로젝트들을 카테고리 별로 정리해서 보여줌
+* [Dead Coins](https://deadcoins.com/)
+  * 이름 그대로 죽은(스캠, 해킹 등) 블록체인 프로젝트들을 확인할 수 있는 사이트
 
 ## 프로그래밍
 * [Develop a blockchain application from scratch in Python](https://www.ibm.com/developerworks/cloud/library/cl-develop-blockchain-app-in-python/index.html)
