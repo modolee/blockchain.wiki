@@ -4,6 +4,7 @@
 * [Ethereum](https://github.com/modolee/blockchain/wiki/Ethereum)
   * [Dapp Development](https://github.com/modolee/blockchain/wiki/Dapp-Development)
   * [ERC](https://github.com/modolee/blockchain/wiki/ERC)
+* [Hyperledger](https://github.com/modolee/blockchain/wiki/Hyperledger)
 * [ETC](https://github.com/modolee/blockchain/wiki/ETC)
 * [Dictionary](https://github.com/modolee/blockchain/wiki/Dictionary)
   * [Transactions](https://github.com/modolee/blockchain/wiki/Transactions)
