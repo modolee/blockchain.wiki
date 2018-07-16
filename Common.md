@@ -44,6 +44,7 @@
   * 기린, 길벗, 체스 세 분이 진행하시는 인터넷 방송. 다소 욕설이 섞여 있긴하지만 어려운 내용을 쉽게 풀어준다.
 
 ## 사이트
+* [DCent 위키](https://dcent.wiki) - 백서 모음
 * [블록체인 라이브러리 - 프로그래머스](https://programmers.co.kr/pages/blockchain)
 * [삼성SDS - 블록체인 분석 자료](https://www.samsungsds.com/global/support/resources?lang=ko&top=블록체인)
 * [디센터 밋업](https://meetup.decenter.kr/)
