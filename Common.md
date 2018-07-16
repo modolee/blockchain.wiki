@@ -1,5 +1,8 @@
 # 블록체인에 대한 학습 자료
 
+## 책
+* [외계어 없이 이해하는 암호화폐](http://www.yes24.com/24/Goods/61786482) - 송범근
+
 ## 영상
 * [신세계 질서를 불러오는 세계 경제 붕괴와 돈의 비밀](https://youtu.be/1_0li7LByTM)
   * 화페와 돈의 차이를 시작으로 인플레이션 발생 원인, 달러가 찍어져 나오는 과정 등 화폐 체계의 문제점을 지적하는 내용
@@ -9,12 +12,22 @@
   * 'Blockchain at Berkeley'강의를 한국어 자막과 함께 제공. 강의 자료와 숙제도 있다.
 
 ## 글
-  * 표철민 체인파트너스 대표
-    * [블록체인 암호화폐 초보자떼기](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90-%EC%B4%88%EB%B3%B4%EC%9E%90%EB%96%BC%EA%B8%B0.pdf)
-    * [블록체인 혁명과 콘텐츠 비즈니스의 기회](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_for_content_industy.pdf)
-    * [블록체인 비즈니스의 거의 모든 것](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_Business_101_Chain_Partners.pdf)
-    * [블록체인은 현재 어디쯤 와있나?](https://charlespyo.com/2017/11/16/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%9D%80-%ED%98%84%EC%9E%AC-%EC%96%B4%EB%94%94%EC%AF%A4-%EC%99%80%EC%9E%88%EB%82%98/)
+* [중학생에게 블록체인 설명하기](https://outstanding.kr/easyblockchain20180713/) - 아웃스탠딩 김지윤 기자
+  * [Blockchain for Kids](https://www.youtube.com/watch?time_continue=16&v=vPMDpb9ho4s) - Lisk Academy
+  * ["I love you!" Blockchain explained.](https://www.youtube.com/watch?time_continue=4&v=n4It8u1HOrs)
+  * [Blockchain Expert Explains One Concept in 5 Levels of Difficulty](https://www.youtube.com/watch?v=hYip_Vuv8J0)
+    * 5가지 수준에 맞춰 블록체인을 설명해 주는 영상 (유치원생 / 초등학생 / 대학생 / 대학원생 / 전문가)
+  * [비트코인, 블록체인 한 방에 이해하기](https://youtu.be/ARpl5macZ-M) - 쥐픽쳐스
+  * [초딩도 이해하는 블록체인 원리](https://youtu.be/9sTvYuxcii8) - 은아나의 블록체인 뉴스
+  * ["외계어 없이 이해하는 암호화폐" 저자 송범근 LIVE](https://youtu.be/c7idyL5vZs0) - 스튜디오 디센트럴
+
 * [블록체인-암호화폐-ICO-토큰은 어떻게 연결되는 걸까?](https://outstanding.kr/tokenico20170117/) - 아웃스탠딩
+
+* 표철민 체인파트너스 대표
+  * [블록체인 암호화폐 초보자떼기](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90-%EC%B4%88%EB%B3%B4%EC%9E%90%EB%96%BC%EA%B8%B0.pdf)
+  * [블록체인 혁명과 콘텐츠 비즈니스의 기회](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_for_content_industy.pdf)
+  * [블록체인 비즈니스의 거의 모든 것](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_Business_101_Chain_Partners.pdf)
+  * [블록체인은 현재 어디쯤 와있나?](https://charlespyo.com/2017/11/16/%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%9D%80-%ED%98%84%EC%9E%AC-%EC%96%B4%EB%94%94%EC%AF%A4-%EC%99%80%EC%9E%88%EB%82%98/)
 * [Cryptoeconomics 101](https://medium.com/onther-tech/cryptoeconomics-101-9d9fcc226cb5)
 * [Vertial Platform](http://verticalplatform.kr/)
   * [블록체인 생태계 플레이어(Player)들 간의 역할 지도](http://verticalplatform.kr/archives/10015)
