@@ -20,9 +20,7 @@
   * [비트코인, 블록체인 한 방에 이해하기](https://youtu.be/ARpl5macZ-M) - 쥐픽쳐스
   * [초딩도 이해하는 블록체인 원리](https://youtu.be/9sTvYuxcii8) - 은아나의 블록체인 뉴스
   * ["외계어 없이 이해하는 암호화폐" 저자 송범근 LIVE](https://youtu.be/c7idyL5vZs0) - 스튜디오 디센트럴
-
 * [블록체인-암호화폐-ICO-토큰은 어떻게 연결되는 걸까?](https://outstanding.kr/tokenico20170117/) - 아웃스탠딩
-
 * 표철민 체인파트너스 대표
   * [블록체인 암호화폐 초보자떼기](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90-%EC%B4%88%EB%B3%B4%EC%9E%90%EB%96%BC%EA%B8%B0.pdf)
   * [블록체인 혁명과 콘텐츠 비즈니스의 기회](https://github.com/modolee/blockchain/raw/master/documents/%ED%91%9C%EC%B2%A0%EB%AF%BC_Blockchain_for_content_industy.pdf)
