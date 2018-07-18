@@ -71,6 +71,8 @@
   * [Ethernaut 소개](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut)
   * [Level 0.Hello Ethernaut 풀이](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-0-hello-ethenaut)
   * [Level 1.Fallback](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-1-fallback)
+  * [Level 2.Fallout](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-2-fallout)
+  * [Level 3.Coin Flip](https://steemit.com/kr-dev/@modolee/ethereum-ethernaut-3-coin-flip)
 * [Onther Inc.](https://medium.com/onther-tech)
   * [Onther DevCon0](https://github.com/modolee/blockchain/wiki/Onther-Devcon0)
 * [Haechi Labs](https://medium.com/haechi-labs)
