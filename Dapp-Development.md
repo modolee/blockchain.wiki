@@ -59,6 +59,14 @@
   * [Part1](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2)
   * [Part2](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-2-30b3d335aa1f)
   * [Part3](https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-3-331c2712c9df)
+* Create your first Ethereum dAPP with Web3 and Vue.JS
+  * [Part1](https://itnext.io/create-your-first-ethereum-dapp-with-web3-and-vue-js-c7221af1ed82)
+  * [Part2](https://itnext.io/create-your-first-ethereum-dapp-with-web3-and-vue-js-part-2-52248a74d58a)
+  * [Part3](https://itnext.io/create-your-first-ethereum-dapp-with-web3-and-vue-js-part-3-dc4f82fba4b4)
+* CREATE YOUR BLOCKCHAIN DAPP WITH ETHEREUM AND VUEJS
+  * [Intro](https://www.danielefavi.com/create-your-blockchain-dapp-with-ethereum-and-vuejs/)
+  * [Part1](https://www.danielefavi.com/create-your-blockchain-dapp-with-ethereum-and-vuejs-part-1/)
+  * [Part2](https://www.danielefavi.com/create-your-blockchain-dapp-with-ethereum-and-vuejs-tutorial-part-2/)
 * [Zastrin 간단한 이더리움 기반 투표 무료 강의](https://kr.zastrin.com/courses/4/lessons/1-1)
 * [블럭체인.데브](http://blockchaindev.kr/board/ethereum)
 * [블록체인 해커톤에서 Dapp개발하기](https://cfile1.onoffmix.com/attach/JeJcOOSITddA5PHbajz7M8ciVRqXjCet)
