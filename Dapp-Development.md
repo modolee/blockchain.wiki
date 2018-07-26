@@ -42,6 +42,7 @@
 
 * [Vyper](https://vyper.readthedocs.io)
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
+  * [Understanding Vyper: The slick New Ethereum language](https://blockgeeks.com/guides/understanding-vyper/)
 
 ## EVM
 * [OPCODE JUMP, JUMPDEST 차이를 확인할 수 있는 예제](https://github.com/androlo/solidity-workshop/blob/master/tutorials/2016-03-11-advanced-solidity-II.md)
