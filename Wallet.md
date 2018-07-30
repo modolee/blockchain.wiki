@@ -10,3 +10,4 @@
 
 * https://coinsutra.com/best-etherum-wallets/
 * https://99bitcoins.com/best-ethereum-wallet-review/
+* https://m.blog.naver.com/po8korea/221329379366
