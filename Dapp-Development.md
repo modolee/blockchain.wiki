@@ -25,9 +25,11 @@
 ### 프레임워크 & 라이브러리
 * [Truffle](http://truffleframework.com/)
   * [설치 및 사용 방법](https://github.com/modolee/blockchain/wiki/Truffle-installation)
+  * [Truffle을 이용한 DApp 개발환경 구성](https://medium.com/@weekly.teckle/truffle%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-dapp-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1-14a98dc49db2)
 * [OpenZeppelin](https://openzeppelin.org/)
 ### Online IDE
 * [Remix](https://remix.ethereum.org)
+  * [Remix — Solidity IDE](https://medium.com/@weekly.teckle/remix-solidity-ide-d16af87e597f)
 * [EthFiddle](https://ethfiddle.com/)
 
 ### 개발 언어
