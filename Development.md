@@ -1,6 +1,6 @@
-# Dapp 개발 참고 자료
+# 개발 참고 자료
 
-## 개발 환경
+## Dapp 개발 환경
 ### 블록체인 노드
 * [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
 * [Parity](https://www.parity.io/) - Public & Private Network
@@ -48,6 +48,9 @@
 
 ## EVM
 * [OPCODE JUMP, JUMPDEST 차이를 확인할 수 있는 예제](https://github.com/androlo/solidity-workshop/blob/master/tutorials/2016-03-11-advanced-solidity-II.md)
+
+## 네트워크 구성
+* [Setup your own private Proof-of-Authority Ethereum network with Geth](https://hackernoon.com/setup-your-own-private-proof-of-authority-ethereum-network-with-geth-9a0a3750cda8)
 
 ## 개발 튜토리얼
 * [크립토 좀비](https://cryptozombies.io)
