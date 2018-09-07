@@ -1,4 +1,34 @@
-## 트랜잭션 전송 과정
+## 데이터
+* 핫 데이터<br>
+자주 사용하는 데이터
+* 콜드 데이터<br>
+자주 사용되지 않지만 보관이 필요한 데이터
+
+## 스토리지
+**데이터 저장소**
+* 핫 스토리지
+  * 일반 : 핫 데이터를 저장하는 저장소. 빠르게 접근할 수 있어야 한다. (속도 > 용량)
+  * 암호화폐 : 온라인으로 연결 되어 바로 출금이 가능한 저장소
+  * 예시
+    * 인터넷에 연결 된 PC
+    * 데이터베이스
+    * 클라우드
+
+* 콜드 스토리지
+  * 일반 : 콜드 데이터를 저장하는 저장소. 많은 데이터를 저장할 수 있어야 한다. (속도 < 용량)
+  * 암호화폐 : 오프라인 상태를 유지하여 바로 출금이 불가능한 저장소
+  * 예시
+    * USB 메모리
+    * 종이에 적어 놓음
+    * 머리 속에 기억
+## 월렛
+**단순히 개인키를 저장하는 것 이 외의 더 많은 기능을 제공**
+* 새로운 계정 생성
+* 서명 생성
+* 트랜잭션 생성
+* 추가 적인 보안 설정 (패턴, 지문, 안면 인식 등)
+
+### 트랜잭션 전송 과정
 1. 트랜잭션 내용 작성<br>
 A가 B한테 1 ETH를 보내겠다.
 2. 개인키로 서명<br>
@@ -8,47 +38,43 @@ Parity, MyEtherWallet, MetaMask 등등
 
 ### 핫 월렛 vs 콜드 월렛
 * 핫 월렛
+  * 온라인 상태에서 개인키가 만들어진 경우
   * 1, 2, 3번 과정을 모두 온라인 상태에서 진행
   * 해킹으로 데이터가 유출되면 개인키도 같이 유출 될 위험이 있음.
+  * 보안
+    * 2FA(Two-Factor Authentication) : 지문, OTP, PIN
+
 * 콜드 월렛
+  * 오프라인 상태에서 개인키가 만들어진 경우
+    * 예시 : MEW 프로그램을 USB에 다운 받아서 오프라인 상태의 PC로 옮긴 후 계정(개인키/공개키)를 생성한 경우
   * 1, 2번 과정은 오프라인 상태에서 진행하고 3번 과정만 온라인 상태에서 진행
+    * [MEW의 오프라인 전송](https://youtu.be/quQE2R9Z_Yk?t=8m1s)
+    * [콜드라 콜드월렛 오프라인 전송](https://youtu.be/rRyWV90Fo8Y?t=6m52s)
   * 해킹으로 인해 개인키가 유출 될 위험이 없음.
 
-## 데이터
-* 핫 데이터<br>
-자주 사용하는 데이터
-* 콜드 데이터<br>
-자주 사용되지 않지만 보관이 필요한 데이터
-
-## 스토리지
-**데이터 저장소**
-* 핫 스토리지<br>
-핫 데이터를 저장하는 저장소. 빠르게 접근할 수 있어야 한다. (속도 > 용량)
-* 콜드 스토리지<br>
-콜드 데이터를 저장하는 저장소. 많은 데이터를 저장할 수 있어야 한다. (속도 < 용량)
-
-## 월렛
-**단순히 개인키를 저장하는 것 이 외의 더 많은 기능을 제공**
-* 새로운 계정 생성
-* 서명 생성
-* 트랜잭션 생성
-* 추가 적인 보안 설정 (패턴, 지문, 안면 인식 등)
-
-### 핫 월렛
-**온라인에 연결 된 핫 스토리지에 프라이빗키를 저장하고 있어서 바로 출금이 가능한 지갑**
-* 종류
-  * 온라인 지갑 (MetaMask, Jaxx)
+### 다양한 종류의 월렛
+* 온라인 월렛
   * 거래소 지갑
-* 보안
-  * 2FA(Two-Factor Authentication) : 지문, OTP, PIN
-
-### 콜드 월렛
-**온라인에 연결되어 있지 않는 콜드 스토리지에 프라이빗키를 저장하고 있어서 바로 출금이 불가능한 지갑**
-* 종류
-  * USB 메모리
-  * 종이 지갑
-  * 머리 속에 기억
-  * 하드웨어 월렛 (Trezor, Nano Ledger S)
+* 소프트웨어 월렛
+  * MetaMask<br>
+![MetaMask](https://en.bitcoinwiki.org/upload/en/images/thumb/e/eb/Metamask.png/400px-Metamask.png)
+  * Mist
+![Mist](https://cdn-images-1.medium.com/max/1200/0*QOKHI2MXvZaNIu6r.)
+  * Parity
+![Parity](http://ether.direct/wp-content/uploads/2017/07/1500110327_234_guide-purchase-cat-using-parity-browser-extension.png)
+  * 기타 블록체인 지갑을 포함하고 있는 프로그램
+    * Geth(Go-Ethereum)
+    * Bitcoin Core
+* 하드웨어 월렛
+  * Nano Ledger S<br>
+![Nano_Ledger](https://vlearn2earn.files.wordpress.com/2017/08/ledger-nano-s-fold-large.png?w=326)
+  * Trezor<br>
+![Trezor](https://doc.satoshilabs.com/trezor-faq/_images/trezor_transparent.png)
+* 모바일 월렛
+  * Jaxx<br>
+  ![jaxx](https://steemitimages.com/0x0/https://steemitimages.com/DQmRz1Riq4eTEmjxU4r4o76dDRsWWkrKedfYJf5KsqUBJTb/image.png)
+* 페이퍼 월렛<br>
+![Paper_Wallet](https://99bitcoins.com/wp-content/uploads/2018/08/paper-wallet-2.jpg)
 
 ## 거래소의 월렛 운영방식
 * 핫 월렛을 사용하지만 콜드월렛에 대부분 자산을 저장해두면서 안전하게 보호함
@@ -58,7 +84,7 @@ Parity, MyEtherWallet, MetaMask 등등
 * [거래소별 콜드월렛 비율 문의 결과](https://steemit.com/kr/@hozaebox/64gsz1)
 
 ## 멀티 시그 월렛
-* M of N : N개의 개인키 중에서 M개의 키에 의해 출금 서명이 되어야지만 출금이 이루어지는 지갑
+* M of N : N개의 개인키 중에서 M개의 키에 의해 출금 서명이 되어야지만 출금이 이루어지는 월렛
 * 자산을 1인이 단독으로는 출금하지 못하고 2인 이상의 동의가 있어야 출금할 수 있는 형태
 * 스마트 컨트랙트 형태로 구현되어 있는 일종의 dApp
 
@@ -72,11 +98,14 @@ Parity, MyEtherWallet, MetaMask 등등
   * 부모는 양측이 동의하지 않는 이상 자녀에게서 돈을 가져올 수 없음
 
 # 참고자료
+* [핫월렛과 콜드월렛의 개념](https://steemit.com/kr/@twinbraid/5ebjr9)
 * [콜드 스토리지 - 나무위키](https://namu.wiki/w/%EC%BD%9C%EB%93%9C%20%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80)
 * [클라우드 스토리지와 핫•콜드 데이터](http://blog.directcloud.net/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80%EC%99%80-%ED%95%AB%E2%80%A2%EC%BD%9C%EB%93%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0/)
 * [[코인기본 #8] 핫월렛과 콜드월렛을 구분하는건](https://steemit.com/coinkorea/@browniebear/3drnwm-8)
 * [[블록집착남] 핫월렛(Hot wallet), 콜드월렛(Cold wallet), 멀티시그월렛(Multi-Sig wallet)! 지갑에도 종류가 있다](https://steemit.com/kr/@coinsight/hot-wallet-cold-wallet-multi-sig-wallet)
 * [[쫄불] 쫄지마 블록체인 #40회: 핫월렛과 콜드월렛의 개념 hot & cold wallet](https://steemit.com/kr/@powerguy/40-hot-and-cold-wallet)
+* [암호화폐 지갑, 왜 필요하고 어떻게 만들까](http://www.thebchain.co.kr/news/articleView.html?idxno=185)
+* [지갑의 종류와 그 특징들](https://medium.com/hexlant/key-management-on-dapp-service-3-3-44ce0445edf4)
 * [The Top 10 Best Ethereum Wallets (2018 Edition)](https://coinsutra.com/best-etherum-wallets/)
 * [Best Ethereum Wallet (2018 Update) – 5 Options Reviewed](https://99bitcoins.com/best-ethereum-wallet-review/)
 * [[Info] 암호화폐 월렛(Crypto Wallets)](https://m.blog.naver.com/po8korea/221329379366)
