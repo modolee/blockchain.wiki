@@ -2,6 +2,20 @@
 - [ ] 니모닉
 - [ ] BIP
 
+# 개인키 생성 방식에 따른 분류
+* 비트코인에서는 보안을 위해서 비트코인 주소를 일회용으로 사용하길 권장한다.
+* 그래서 100개의 거래를 위해서는 100개의 주소가 필요하다. (100개의 개인키를 저장해야 한다.)
+## 비결정적 지갑 (Non-deterministic Wallet)
+* 매번 무작위하게 개인키를 생성하고, 그에 따른 비트코인 주소를 사용한다.
+* 보관이 어렵다.
+## 결정적 지갑 (Deterministic Wallet)
+* 특정 키워드를 기반으로 주소를 생성한다.
+## 계층 결정적 지갑 (Hierarchical Deterministic Wallet - HD Wallet)
+* 말 그대로 계층적으로 구분되어 상위 계층의 키를 이용해서는 하위 계층을 제어할 수 있지만, 하위 계층의 키를 이용해서는 상위 계층을 제어할 수 없다.
+
+---
+# 저장 방법에 따른 분류 (핫 월렛 vs 콜드 월렛)
+
 ## 데이터
 * 핫 데이터<br>
 자주 사용하는 데이터
@@ -25,6 +39,7 @@
     * USB 메모리
     * 종이에 적어 놓음
     * 머리 속에 기억
+
 ## 월렛
 **단순히 개인키를 저장하는 것 이 외의 더 많은 기능을 제공**
 * 새로운 계정 생성
@@ -113,3 +128,4 @@ Parity, MyEtherWallet, MetaMask 등등
 * [The Top 10 Best Ethereum Wallets (2018 Edition)](https://coinsutra.com/best-etherum-wallets/)
 * [Best Ethereum Wallet (2018 Update) – 5 Options Reviewed](https://99bitcoins.com/best-ethereum-wallet-review/)
 * [[Info] 암호화폐 월렛(Crypto Wallets)](https://m.blog.naver.com/po8korea/221329379366)
+* [bitcoinbook - ch05.Wallets](https://github.com/bitcoinbook/bitcoinbook/blob/develop/ch05.asciidoc)
