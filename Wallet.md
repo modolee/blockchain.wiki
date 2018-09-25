@@ -6,14 +6,18 @@
 * 비트코인에서는 보안을 위해서 비트코인 주소를 일회용으로 사용하길 권장한다.
 * 그래서 100개의 거래를 위해서는 100개의 주소가 필요하다. (100개의 개인키를 저장해야 한다.)
 ## 비결정적 지갑 (Non-deterministic Wallet)
+![nd_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0501.png)
 * 매번 무작위하게 개인키를 생성하고, 그에 따른 비트코인 주소를 사용한다.
 * 보관이 어렵다.
 ## 결정적 지갑 (Deterministic Wallet)
+![d_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0502.png)
 * 특정 키워드를 기반으로 주소를 생성한다.
 ## 계층 결정적 지갑 (Hierarchical Deterministic Wallet - HD Wallet)
+![hd_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0503.png)
 * 말 그대로 계층적으로 구분되어 상위 계층의 키를 이용해서는 하위 계층을 제어할 수 있지만, 하위 계층의 키를 이용해서는 상위 계층을 제어할 수 없다.
 
 ---
+
 # 저장 방법에 따른 분류 (핫 월렛 vs 콜드 월렛)
 
 ## 데이터
