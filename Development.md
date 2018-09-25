@@ -1,9 +1,5 @@
 # 개발 참고 자료
 
-## 개념 정리
-### 타원곡선
-* [타원곡선과 블록체인](https://brunch.co.kr/@nujabes403/13)
-
 ## Dapp 개발 환경
 ### 블록체인 노드
 * [Geth](https://geth.ethereum.org/downloads/) - Public & Private Network
