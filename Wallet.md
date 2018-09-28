@@ -1,18 +1,63 @@
+# 개인키 & 공개키
+## 개인키
+* 랜덤 한 256bit로 이뤄진 값
+* 일반 난수 생성기로 개인키를 생성하는 것보다 엔트로피 (무작위성)가 높은 함수로 생성해야 안전하다.
+* 최소 값 : 0x1
+* 최대 값 : 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364140
+* 2^256 = 1.1579209e+77, 가시적 우주의 원자 개수로 표현되는 10^80과 맞먹는 숫자
+* [비트코인 주소 생성기](https://www.bitaddress.org)
+
+## 공개키와 주소
+* 개인키를 생성했으면 타원곡선 곱셈을 이용해서 공개키를 계산할 수 있다.
+* 비트코인은 [secp256k1](https://en.bitcoin.it/wiki/Secp256k1)을 사용한다.
+<img width=70% src=https://cdn-images-1.medium.com/max/1600/1*-QjaWiSA_sseKFvilnLuIg.png>
+<img width=70% src=https://cdn-images-1.medium.com/max/1600/1*UvUBtk_tmCTvIf_7v9R26w.png>
+
+* Base64 : 64가지의 문자로 수를 표현. A-Z(26), a-z(26), 0-9(10), +, / (2)
+* Base58 : 58가지의 문자로 수를 표현. Base64에서 헷갈릴 수 있는 0-O(숫자 영, 대문자 오), I-l(대문자 아이, 소문자 엘), +, / 6문자를 뺀 것
+
 # 개인키 생성 방식에 따른 분류
 * 비트코인에서는 보안을 위해서 비트코인 주소를 일회용으로 사용하길 권장한다.
 * 그래서 100개의 거래를 위해서는 100개의 주소가 필요하다. (100개의 개인키를 저장해야 한다.)
+
 ## 비결정적 지갑 (Non-deterministic Wallet)
-![nd_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0501.png)
 * 매번 무작위하게 개인키를 생성하고, 그에 따른 비트코인 주소를 사용한다.
-* 보관이 어렵다.
+* 보관이 어렵다. 공개키 - 개인키 쌍을 모두 백업해야 한다.
+<img width=70% src=https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0501.png>
+
 ## 결정적 지갑 (Deterministic Wallet)
-![d_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0502.png)
-* 특정 키워드를 기반으로 주소를 생성한다.
+* 하나의 시드를 기반으로 규칙을 가지고 주소를 생성한다.
+<img width=70% src=https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0502.png>
+
 ## 계층 결정적 지갑 (Hierarchical Deterministic Wallet - HD Wallet)
-![hd_wallet](https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0503.png)
 * 말 그대로 계층적으로 구분되어 상위 계층의 키를 이용해서는 하위 계층을 제어할 수 있지만, 하위 계층의 키를 이용해서는 상위 계층을 제어할 수 없다.
+* [BIP-0032](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)
+<img width=70% src=https://github.com/bitcoinbook/bitcoinbook/raw/develop/images/mbc2_0503.png>
 
 ## Mnemonic
+* 결정적 지갑의 시드를 생성할 수 있는 엔트로피를 사람이 기억하고 읽기 쉬운 방식으로 저장하기 위해, 단어로 표현한 것
+* [BIP-0039](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+* [Mnemonic Wordlists](https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md)
+* [Mnemonic Code Converter](https://iancoleman.io/bip39/)
+
+<pre>
+* ENT : initial entropy length
+* CS : the checksum length
+* MS : the length of the generated mnemonic sentence in words.
+
+CS = ENT / 32
+MS = (ENT + CS) / 11
+
+|  ENT  | CS | ENT+CS |  MS  |
++-------+----+--------+------+
+|  128  |  4 |   132  |  12  |
+|  160  |  5 |   165  |  15  |
+|  192  |  6 |   198  |  18  |
+|  224  |  7 |   231  |  21  |
+|  256  |  8 |   264  |  24  |
+</pre>
+
+<img width=70% src="https://cdn-images-1.medium.com/max/1600/1*Zl8ylXxD3npMdkvZIBXr5g.png">
 
 ---
 
@@ -132,7 +177,8 @@ Parity, MyEtherWallet, MetaMask 등등
 * [[Info] 암호화폐 월렛(Crypto Wallets)](https://m.blog.naver.com/po8korea/221329379366)
 * [bitcoinbook - ch05.Wallets](https://github.com/bitcoinbook/bitcoinbook/blob/develop/ch05.asciidoc)
 * [How to generate your very own Bitcoin private key](https://medium.freecodecamp.org/how-to-generate-your-very-own-bitcoin-private-key-7ad0f4936e6c)
-* [BIP-0032](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)
-* [BIP-0039](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
 * [Mnemonic Code Converter](https://iancoleman.io/bip39/)
 * [Using Mnemonics to create Wallets](https://medium.com/vault0x/using-mnemonics-to-create-wallets-52d37f819bfa)
+* [My notes on bitcoin addresses](https://medium.com/@ismailakkila/my-notes-on-bitcoin-addresses-f9689fd3057f)
+* [Bitcoin mnemonic phrase in Elixir
+](https://blog.lelonek.me/bitcoin-mnemonic-phrase-in-elixir-805c5d655500)
