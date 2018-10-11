@@ -1,7 +1,9 @@
 # Geth 분석 자료
 
 ## Onther Inc.
-
+* [Geth 세미나 - cmd, node 패키지 분석](https://github.com/modolee/blockchain/blob/master/ethereum/geth/%5BGeth%5Dcmd_node.pdf)
+* [Geth 세미나 - consensus, types, event, miner 패키지 분석](https://github.com/modolee/blockchain/blob/master/ethereum/geth/%5BGeth%5Dconsensus_type_event_miner.pdf)
+* [Geth 세미나 - state, trie, ethapi, rawdb, ethdb 패키지 분석](https://github.com/modolee/blockchain/blob/master/ethereum/geth/%5BGeth%5Dstate_trie_ethapi_rawdb_ethdb.pdf)
 
 ## Steemit @sigmoid 님 자료
 * [나의 이더리움 분석기 - geth](https://steemit.com/ethereum/@sigmoid/geth)
@@ -31,3 +33,11 @@
 * [지갑 앱의 계정생성 과정 정리](https://steemit.com/ethereum/@sigmoid/7q9ftm)
 
 ## Steemit @woojin.joe 님 자료
+* [자바 개발자의 go-ethereum(geth) 소스 분석기: Day 01](https://steemit.com/kr/@woojin.joe/go-ethereum-geth-day-01)
+* [자바 개발자의 go-ethereum 소스 읽기: Day 2](https://steemit.com/kr/@woojin.joe/go-ethereum-geth-day-02)
+* [자바 개발자의 go-ethereum 소스 읽기: Day 3](https://steemit.com/kr/@woojin.joe/go-ethereum-geth-day-3)
+* [자바 개발자의 go-ethereum 소스 읽기: Day 4](https://steemit.com/kr/@woojin.joe/go-ethereum-day-4)
+* [자바 개발자의 go-ethereum 소스 읽기: Day 5](https://steemit.com/kr/@woojin.joe/go-ethereum-day-5)
+* [자바 개발자의 go-ethereum 소스 읽기: Day 6](https://steemit.com/kr/@woojin.joe/go-ethereum-day-6)
+* [geth 소스 읽기 Part2 Day01](https://steemit.com/kr/@woojin.joe/geth-part2-day01)
+* [geth 소스 읽기 Part2 Day02](https://steemit.com/kr/@woojin.joe/geth-part2-day02)
