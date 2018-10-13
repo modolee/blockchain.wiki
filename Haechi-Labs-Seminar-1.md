@@ -1,5 +1,3 @@
-![Haechi_Labs_Seminar_#1](https://scontent-icn1-1.xx.fbcdn.net/v/t1.0-9/33895726_1716266221791561_5323035329672773632_n.jpg?_nc_cat=0&oh=8eaf60b328b212c1808788f763decbb3&oe=5BB12742)
-
 ## 1부: 스마트 컨트랙트 보안 (JongHo Kim, HAECHI Labs CEO)
 The DAO, Parity Multi-sig 지갑 동결 사건, SMT 무단 복제 사건 등 스마트 컨트랙트 보안과 관련하여 많은 해킹 사건들이 존재해왔습니다. 해당 세션에서는 스마트 컨트랙트 해킹 사건이 발생한 이유와 대안에 대해서 심도 있게 살펴볼 예정입니다.
 * [영상](https://youtu.be/nSAq-VRCck0)
