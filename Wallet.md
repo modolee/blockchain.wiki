@@ -134,9 +134,9 @@ Parity, MyEtherWallet, MetaMask 등등
     * Geth(Go-Ethereum)
     * Bitcoin Core
 * 하드웨어 월렛
-  * Nano Ledger S<br>
+  * Ledger Nano S<br>
 ![Nano_Ledger](https://vlearn2earn.files.wordpress.com/2017/08/ledger-nano-s-fold-large.png?w=326)
-  * Trezor<br>
+  * Trezor One<br>
 ![Trezor](https://doc.satoshilabs.com/trezor-faq/_images/trezor_transparent.png)
 * 모바일 월렛
   * Jaxx<br>
