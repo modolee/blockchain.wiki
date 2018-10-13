@@ -6,6 +6,7 @@
 * [Ethereum](https://github.com/modolee/blockchain/wiki/Ethereum)
   * [Development](https://github.com/modolee/blockchain/wiki/Development)
   * [Geth](https://github.com/modolee/blockchain/wiki/Geth)
+  * [Seminar](https://github.com/modolee/blockchain/wiki/Seminar)
 * [Hyperledger](https://github.com/modolee/blockchain/wiki/Hyperledger)
 * [ETC](https://github.com/modolee/blockchain/wiki/ETC)
 * [Dictionary](https://github.com/modolee/blockchain/wiki/Dictionary)
