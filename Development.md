@@ -49,8 +49,9 @@
 ## EVM
 * [OPCODE JUMP, JUMPDEST 차이를 확인할 수 있는 예제](https://github.com/androlo/solidity-workshop/blob/master/tutorials/2016-03-11-advanced-solidity-II.md)
 
-## 네트워크 구성
+## 프라이빗 네트워크 구성
 * [Setup your own private Proof-of-Authority Ethereum network with Geth](https://hackernoon.com/setup-your-own-private-proof-of-authority-ethereum-network-with-geth-9a0a3750cda8)
+* [AWS와 Puppeth를 활용한 Ethereum Private Blockchain (POA) 구축하기](https://steemit.com/ethereum/@dlgusdn616/aws-puppeth-ethereum-private-blockchain-poa)
 
 ## 개발 튜토리얼
 * [크립토 좀비](https://cryptozombies.io)
