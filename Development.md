@@ -52,6 +52,8 @@
 ## 프라이빗 네트워크 구성
 * [Setup your own private Proof-of-Authority Ethereum network with Geth](https://hackernoon.com/setup-your-own-private-proof-of-authority-ethereum-network-with-geth-9a0a3750cda8)
 * [AWS와 Puppeth를 활용한 Ethereum Private Blockchain (POA) 구축하기](https://steemit.com/ethereum/@dlgusdn616/aws-puppeth-ethereum-private-blockchain-poa)
+* [POA 합의 알고리즘으로 구현하는 Private Network](http://blockchaindev.kr/models/content/97)
+* [eth-netstats - 이더리움 네트워크 상태 모니터링 툴 설치하기](http://blockchaindev.kr/models/content/98)
 
 ## 개발 튜토리얼
 * [크립토 좀비](https://cryptozombies.io)
