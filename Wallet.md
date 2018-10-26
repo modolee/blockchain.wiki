@@ -116,7 +116,8 @@ Parity, MyEtherWallet, MetaMask 등등
   * 오프라인 상태에서 개인키가 만들어진 경우
     * 예시 : MEW 프로그램을 USB에 다운 받아서 오프라인 상태의 PC로 옮긴 후 계정(개인키/공개키)를 생성한 경우
   * 1, 2번 과정은 오프라인 상태에서 진행하고 3번 과정만 온라인 상태에서 진행
-    * [MEW의 오프라인 전송](https://youtu.be/quQE2R9Z_Yk?t=8m1s)
+    * [MEW의 오프라인 전송 - 불새](https://youtu.be/quQE2R9Z_Yk?t=8m1s)
+    * [MEW의 오프라인 전송 - 스티밋 @holcoin](https://steemit.com/myetherwallet/@holcoin/myetherwallet-using-myetherwallet-like-cold-wallet)
     * [콜드라 콜드월렛 오프라인 전송](https://youtu.be/rRyWV90Fo8Y?t=6m52s)
   * 해킹으로 인해 개인키가 유출 될 위험이 없음.
 
