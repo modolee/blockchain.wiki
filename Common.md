@@ -53,7 +53,7 @@
 * [Dead Coins](https://deadcoins.com/)
   * 이름 그대로 죽은(스캠, 해킹 등) 블록체인 프로젝트들을 확인할 수 있는 사이트
 * [신뢰의 진화](https://osori.github.io/trust-ko/)
-  * 합의 알고리즘, 토큰 이코노미 등의 자주 등장하는 *게임 이론*을 이해하기 쉽게 게임처럼 시뮬레이션할 수 있는 곳
+  * 합의 알고리즘, 암호 경제학 등에 자주 등장하는 *게임 이론*을 이해하기 쉽게 게임처럼 시뮬레이션할 수 있는 곳
 ## 프로그래밍
 * [Develop a blockchain application from scratch in Python](https://www.ibm.com/developerworks/cloud/library/cl-develop-blockchain-app-in-python/index.html)
   * [전체 코드가 있는 Github](https://github.com/satwikkansal/ibm_blockchain)
