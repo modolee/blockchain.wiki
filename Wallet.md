@@ -119,6 +119,7 @@ Parity, MyEtherWallet, MetaMask 등등
     * [MEW의 오프라인 전송 - 불새](https://youtu.be/quQE2R9Z_Yk?t=8m1s)
     * [MEW의 오프라인 전송 - 스티밋 @holcoin](https://steemit.com/myetherwallet/@holcoin/myetherwallet-using-myetherwallet-like-cold-wallet)
     * [콜드라 콜드월렛 오프라인 전송](https://youtu.be/rRyWV90Fo8Y?t=6m52s)
+    * [Web3의 sendTransaction, sendRawTransaction](https://github.com/ethereum/wiki/wiki/JavaScript-API#web3ethsendtransaction)
   * 해킹으로 인해 개인키가 유출 될 위험이 없음.
 
 ### 다양한 종류의 월렛
