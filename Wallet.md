@@ -144,6 +144,8 @@ Parity, MyEtherWallet, MetaMask 등등
 * 페이퍼 월렛<br>
 ![Paper_Wallet](https://99bitcoins.com/wp-content/uploads/2018/08/paper-wallet-2.jpg)
 
+* [[21회 서울 이더리움 밋업] 암호화폐 하드웨어 지갑과 모바일 지갑 생태계](https://www.meetup.com/ko-KR/Seoul-Ethereum-Meetup/events/255434240/)
+
 ## 거래소의 월렛 운영방식
 * 핫 월렛을 사용하지만 콜드월렛에 대부분 자산을 저장해두면서 안전하게 보호함
 * 은행의 지급 준비율처럼 당장 필요로 하는 만큼만 핫 월렛에 저장해서 사용
