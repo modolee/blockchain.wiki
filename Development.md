@@ -97,6 +97,7 @@
   * [[블록집착남] 이더리움 스마트 컨트랙트 취약점을 파헤친다(하)](https://youtu.be/A5mYsFsypms) - 코인사이트
 * Hakernoon
   * [Smart Contract Security: Part 1 Reentrancy Attacks](https://hackernoon.com/smart-contract-security-part-1-reentrancy-attacks-ddb3b2429302) - The DAO 해킹의 원인 파악
+* [Keyless Ether](https://blog.sigmaprime.io/solidity-security.html#keyless-eth) - Contract 주소는 deterministic하기 때문에 contract 생성 전에 미리 ether를 보내놓을 수 있고, 그로 인해 발생할 수 있는 취약점이 있다.
 
 ## 다양한 Dapp
 * [크립토 키티](https://www.cryptokitties.co/)
