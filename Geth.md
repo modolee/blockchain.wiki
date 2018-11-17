@@ -31,6 +31,10 @@
 * [이더리움 - 블록을 체인에 넣을때 생기는 일](https://steemit.com/ethereum/@sigmoid/4cknbv)
 * [이더리움의 p2p패키지](https://steemit.com/ethereum/@sigmoid/p2p)
 * [지갑 앱의 계정생성 과정 정리](https://steemit.com/ethereum/@sigmoid/7q9ftm)
+* [LES (Light Ethereum Service) 다시보기](https://steemit.com/geth/@sigmoid/les-light-ethereum-service)
+* [geth 구현체의 패트리샤 트리 테스트](https://steemit.com/ethereum/@sigmoid/edh3a-geth)
+* [Kademlia like 와 Node Table](https://steemit.com/ethereum/@sigmoid/kademlia-like-node-table)
+* [geth로 블록헤더를 채워보겠습니다.](https://steemit.com/ethereum/@sigmoid/uppqd-geth)
 
 ## Steemit @woojin.joe 님 자료
 * [자바 개발자의 go-ethereum(geth) 소스 분석기: Day 01](https://steemit.com/kr/@woojin.joe/go-ethereum-geth-day-01)
