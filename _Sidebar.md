@@ -5,6 +5,7 @@
 * [Bitcoin](https://github.com/modolee/blockchain/wiki/Bitcoin)
 * [Ethereum](https://github.com/modolee/blockchain/wiki/Ethereum)
   * [Development](https://github.com/modolee/blockchain/wiki/Development)
+  * [Core](https://github.com/modolee/blockchain/wiki/EthereumCore)
   * [Geth](https://github.com/modolee/blockchain/wiki/Geth)
   * [Seminar](https://github.com/modolee/blockchain/wiki/Seminar)
 * [Hyperledger](https://github.com/modolee/blockchain/wiki/Hyperledger)
