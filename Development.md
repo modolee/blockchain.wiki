@@ -46,12 +46,6 @@
   * [Beginners Guide to the Vyper Smart Contract Language](https://www.coinbureau.com/smart-contracts/beginners-guide-vyper-language/)
   * [Understanding Vyper: The slick New Ethereum language](https://blockgeeks.com/guides/understanding-vyper/)
 
-## EVM
-* [OPCODE JUMP, JUMPDEST 차이를 확인할 수 있는 예제](https://github.com/androlo/solidity-workshop/blob/master/tutorials/2016-03-11-advanced-solidity-II.md)
-
-## RLP
-* [Data structure in Ethereum | Episode 1: Recursive Length Prefix (RLP) Encoding/Decoding](https://medium.com/coinmonks/data-structure-in-ethereum-episode-1-recursive-length-prefix-rlp-encoding-decoding-d1016832f919)
-
 ## 프라이빗 네트워크 구성
 * [Puppeth를 이용해 AWS에 Private Ethereum Network 구성하기 (PoA)](https://medium.com/day34/puppeth%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-aws%EC%97%90-private-ethereum-network-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0-poa-33b6b0a29b4e)
 * [Setup your own private Proof-of-Authority Ethereum network with Geth](https://hackernoon.com/setup-your-own-private-proof-of-authority-ethereum-network-with-geth-9a0a3750cda8)
