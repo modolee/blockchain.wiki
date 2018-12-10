@@ -41,10 +41,14 @@
   - [ ] 위임 지분 증명, DPos (Delegated Proof of Stake)
   - [ ] 소실 증명, PoB (Proof of Burn)
   
-- [ ] [지갑 (Wallet)](https://github.com/modolee/blockchain/wiki/Wallet)
+- [x] 지갑 (Wallet)
+  - [[Mastering Ethereum] 4장 지갑(Wallet)](https://steemit.com/kr-dev/@modolee/mastering-ethereum-4-wallet)
+  - [지갑의 정의와 종류](https://github.com/modolee/blockchain/wiki/Wallet)
 
-- [ ] 오라클 문제
-  - [ ] [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
+- [x] 오라클 문제
+  - [오라클이란?](https://cointelegraph.com/explained/blockchain-oracles-explained)
+  - [[Mastering Ethereum] Oracle](https://steemit.com/kr-dev/@modolee/mastering-ethereum-oracle)
+  - [Solidity Oraclize 튜토리얼](https://medium.com/day34/solidity-oraclize-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC-2691efcee9a2)
 
 - [ ] ICO (Initial Coin Offering) / TGE(Token Generation Event)
   - 투자 종료 조건
