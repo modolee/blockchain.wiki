@@ -4,6 +4,7 @@
   * [Wallet](https://github.com/modolee/blockchain/wiki/Wallet)
 * [Bitcoin](https://github.com/modolee/blockchain/wiki/Bitcoin)
 * [Ethereum](https://github.com/modolee/blockchain/wiki/Ethereum)
+  * [Ethereum 2.0](https://github.com/modolee/blockchain/wiki/Ethereum2)
   * [Development](https://github.com/modolee/blockchain/wiki/Development)
   * [Core](https://github.com/modolee/blockchain/wiki/EthereumCore)
   * [Geth](https://github.com/modolee/blockchain/wiki/Geth)
